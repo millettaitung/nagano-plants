@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "01",
+    "book_name": "姬岩鏡",
+    "jp_name": "コイワカガミ",
+    "scientific_name": "Schizocodon ilicifolius",
+    "family_zh": "岩梅科",
+    "family_jp": "イワウメ科",
+    "in_nagano": true,
+    "bloom_months": [
+      6,
+      7
+    ],
+    "bloom_label": "6–7月",
+    "elevation_zone": "中部亞高山～高山灌木帶",
+    "book_locations": "中部山區",
+    "mountain_ids": [
+      "shirouma",
+      "yatsugatake",
+      "kisokoma",
+      "tateyama"
+    ],
+    "book_summary": "小型岩鏡，花期 6–7 月，常見於日本中部山區灌木帶與岩壁旁。",
+    "ecology_notes": "廣布於本州中部以北至長野阿爾卑斯（白馬岳、八岳、木曾駒岳）的林緣與濕潤岩坡，常形成低矮常綠地被。",
+    "identification_tips": "葉片較岩鏡（イワカガミ）更小、革質光亮，葉緣鋸齒尖銳；花瓣先端細裂如流蘇，多為淡粉紅，亦有白花型（シロバナコイワカガミ）。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，岩梅科植物葉片厚硬帶澀味，野外切勿摘食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "日本知名高山觀賞植物（山野草），但野外族群受嚴格保護。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "多分布於中部山岳、南阿爾卑斯等國立公園特別保護區，依法禁止採摘或挖掘。",
+    "image_path": "assets/images/01.webp",
+    "image_credit": {
+      "author": "(c) Marco Mussita, some rights reserved (CC BY), uploaded by Marco Mussita",
+      "license": "CC-BY",
+      "platform": "iNaturalist",
+      "source_url": "https://www.inaturalist.org/taxa/850973"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F"
+  },
+  {
+    "id": "02",
+    "book_name": "岩團扇",
+    "jp_name": "イワウチワ",
+    "scientific_name": "Schizocodon uniflorus",
+    "family_zh": "岩梅科",
+    "family_jp": "イワウメ科",
+    "in_nagano": true,
+    "bloom_months": [
+      6,
+      7
+    ],
+    "bloom_label": "6–7月",
+    "elevation_zone": "中部喬木帶～山地岩坡",
+    "book_locations": "中部山區",
+    "mountain_ids": [
+      "togakushi",
+      "nikko"
+    ],
+    "book_summary": "棲息於中部喬木帶林下的早夏開花岩梅科植物，葉形如小型圓團扇。",
+    "ecology_notes": "分布於日本海側至長野北部（戶隱山等）及日光山地，偏好半遮陰、排水良好且保濕的林床與岩隙。",
+    "identification_tips": "葉片近圓形、先端微凹如團扇，葉緣淺波狀齒（不同於岩鏡的銳鋸齒）；每支花莖通常僅頂生 1 朵淡粉紅色漏斗狀花。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，屬觀賞性山林植物，切勿採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "深受日本山野草愛好者喜愛，常於早春至初夏賞花。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "生長緩慢，部分地區列為都道縣級稀有種，國立公園內嚴禁採集。",
+    "image_path": "assets/images/02.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/イワウチワ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%A6%E3%83%81%E3%83%AF"
+  },
+  {
+    "id": "03",
+    "book_name": "岩鏡",
+    "jp_name": "イワカガミ",
+    "scientific_name": "Schizocodon soldanelloides",
+    "family_zh": "岩梅科",
+    "family_jp": "イワウメ科",
+    "in_nagano": true,
+    "bloom_months": [
+      6,
+      7
+    ],
+    "bloom_label": "6–7月",
+    "elevation_zone": "中北部高山帶～亞高山帶",
+    "book_locations": "中部山區",
+    "mountain_ids": [
+      "shirouma",
+      "kisokoma",
+      "tateyama",
+      "nikko"
+    ],
+    "book_summary": "葉面光亮如鏡、花緣細裂的岩梅科代表種，常見於中北部高山帶。",
+    "ecology_notes": "廣布於北海道至本州（白馬岳、木曾駒岳、立山、日光），適應多雪環境，融雪後迅速抽出花莖開花。",
+    "identification_tips": "常綠革質圓葉具光澤（故名「鏡」），葉緣鋸齒明顯且多於姬岩鏡；花莖頂端通常著生 3～6 朵下垂粉紅花，花瓣邊緣深裂如剪紙。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，不可採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "著名日本高山代表花卉，秋季葉片常轉為鮮紅。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "分布於多處國立公園高山帶，禁止採摘與踩踏。",
+    "image_path": "assets/images/03.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/イワカガミ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F"
+  },
+  {
+    "id": "04",
+    "book_name": "谷地蘭",
+    "jp_name": "ヤチラン",
+    "scientific_name": "Hammarbya paludosa",
+    "family_zh": "蘭科",
+    "family_jp": "ラン科",
+    "in_nagano": false,
+    "bloom_months": [
+      7
+    ],
+    "bloom_label": "7月",
+    "elevation_zone": "冷溫帶～高山高層濕原",
+    "book_locations": "日光、八甲田山",
+    "mountain_ids": [
+      "nikko",
+      "hakkoda"
+    ],
+    "book_summary": "極小型濕原蘭科植物，7 月開花，書中點名日光與八甲田山。",
+    "ecology_notes": "僅生長於保存完好的高層濕原水苔（ミズゴケ）之間，依賴特定菌根菌共生，對濕原乾燥化與人為干擾極度敏感。",
+    "identification_tips": "株高僅 5–15 cm，全株黃綠色極不顯眼，花朵微小呈淡綠黃色，唇瓣朝上，不仔細貼近濕原難以察覺。",
+    "edibility_level": "不可食",
+    "edibility_detail": "極度稀有保育蘭科植物，絕對不可採食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "無藥用或合法園藝用途，人工極難栽培，野外盜採會直接導致滅絕。",
+    "conservation_level": "環境省紅皮書 EN",
+    "conservation_detail": "日本環境省紅皮書絕滅危惧 IB 類（EN），各地亦多列為 CR/絕滅種，嚴禁接近踩踏濕原與採集。",
+    "image_path": "assets/images/04.webp",
+    "image_credit": {
+      "author": "Bouke ten Cate",
+      "license": "CC BY 4.0",
+      "platform": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veenmosorchis_-_bog_orchid_-_Hammarbya_paludosa_2.tif"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%81%E3%83%A9%E3%83%B3"
+  },
+  {
+    "id": "05",
+    "book_name": "蝦夷子櫻",
+    "jp_name": "エゾコザクラ",
+    "scientific_name": "Primula cuneifolia",
+    "family_zh": "報春花科",
+    "family_jp": "サクラソウ科",
+    "in_nagano": false,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "北海道高山草本帶～雪田周邊",
+    "book_locations": "利尻山、千島",
+    "mountain_ids": [
+      "rishiri"
+    ],
+    "book_summary": "代表北海道與千島列島北方植物相的報春花，8 月於雪田邊盛開。",
+    "ecology_notes": "非長野分布種，為利尻山、大雪山系雪田跡的代表性群落植物；本州對應近緣種為ハクサンコザクラ。",
+    "identification_tips": "葉片楔形倒卵形、先端具鋸齒；花冠鮮桃紅紫色，5 瓣各深裂成 2 裂片，花心常帶黃色眼點。",
+    "edibility_level": "微毒",
+    "edibility_detail": "報春花科部分物種含刺激性成分（如櫻草醌類），野外切勿入口或揉搓汁液。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "北海道高山花畑指標物種，具極高生態觀賞價值。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "利尻禮文佐呂別國立公園等地區依法嚴禁採摘。",
+    "image_path": "assets/images/05.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/エゾコザクラ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%BE%E3%82%B3%E3%82%B6%E3%82%AF%E3%83%A9"
+  },
+  {
+    "id": "06",
+    "book_name": "矮沙參",
+    "jp_name": "ヒメシャジン",
+    "scientific_name": "Adenophora nikoensis",
+    "family_zh": "桔梗科",
+    "family_jp": "キキョウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "本州中部亞高山～高山草本帶",
+    "book_locations": "日光（白花罕見）",
+    "mountain_ids": [
+      "nikko",
+      "shirouma",
+      "yatsugatake"
+    ],
+    "book_summary": "8 月開花於中部高山草本帶，書中特別提及日光產地及罕見白花型。",
+    "ecology_notes": "分布於東北南部至本州中部（含日光、長野白馬岳與八岳）的草地與岩礫坡，為日本固有高山沙參屬植物。",
+    "identification_tips": "株形纖細低矮，莖葉細長；花朵垂吊呈青紫色鐘形，花柱突出花冠外或近等長，偶見白花變異個體（シロバナヒメシャジン）。",
+    "edibility_level": "不可食",
+    "edibility_detail": "雖平地近緣沙參嫩葉曾作山菜，但高山種受保護且易誤認，不可採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "盛夏高山草坡最具代表性的藍紫色鐘花植物之一。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "多位於國立公園高山草本帶，禁止採摘。",
+    "image_path": "assets/images/06.webp",
+    "image_credit": {
+      "author": "(c) Marco Mussita, some rights reserved (CC BY), uploaded by Marco Mussita",
+      "license": "CC-BY",
+      "platform": "iNaturalist",
+      "source_url": "https://www.inaturalist.org/taxa/504007"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%B7%E3%83%A3%E3%82%B8%E3%83%B3"
+  },
+  {
+    "id": "07",
+    "book_name": "千島離瓣堇",
+    "jp_name": "チシマクモマグサ",
+    "scientific_name": "Saxifraga merkii",
+    "family_zh": "虎耳草科",
+    "family_jp": "ユキノシタ科",
+    "in_nagano": false,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "bloom_label": "7–8月",
+    "elevation_zone": "北海道高山砂礫帶・雪田跡",
+    "book_locations": "利尻山、千島",
+    "mountain_ids": [
+      "rishiri"
+    ],
+    "book_summary": "書中列於利尻山與千島之北方高山草本，7–8 月開花。",
+    "ecology_notes": "經雙重查核：雖中文譯名含「堇」，但依「利尻山、千島」產地確定對應虎耳草科之チシマクモマグサ（Saxifraga merkii），本州中部砂礫地的クモマスミレ（Viola crassa subsp. alpicola，菫菜科）為不同科物種。",
+    "identification_tips": "肉質小葉簇生、葉端通常不三裂（不同於本州クモマグサ）；花白色、5 瓣，花藥呈醒目橘紅色。",
+    "edibility_level": "不明・禁試",
+    "edibility_detail": "無明確可食紀錄且屬稀有北方高山植物，嚴禁試食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "純粹北方生態研究與高山觀賞指標種。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "北海道高山保護植物，多數地區禁止採集。",
+    "image_path": "assets/images/07.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/チシマクモマグサ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%B7%E3%83%9E%E3%82%AF%E3%83%A2%E3%83%9E%E3%82%B0%E3%82%B5"
+  },
+  {
+    "id": "08",
+    "book_name": "柳草",
+    "jp_name": "ヤナギラン",
+    "scientific_name": "Chamaenerion angustifolium",
+    "family_zh": "柳葉菜科",
+    "family_jp": "アカバナ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "中北部山地原野～亞高山開闊地",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "yatsugatake",
+      "nikko",
+      "oze"
+    ],
+    "book_summary": "8 月於山野成片盛開紅紫花穗的高大草本，葉形似柳葉。",
+    "ecology_notes": "先驅植物，常見於山火跡、伐採地或登山道開闊處，長野高原（霧峰、白馬、八岳周邊）夏季常形成壯觀花海。",
+    "identification_tips": "株高可達 1 公尺以上，披針形互生葉形似柳葉；紅紫色 4 瓣花自下而上依序開放形成長總狀花序，果熟後釋放大量白色冠毛種子。",
+    "edibility_level": "可食（注意確認）",
+    "edibility_detail": "嫩芽與乾燥葉片在歐洲與日本歷史上有作山菜與「柳蘭茶（Ivan Chai）」之紀錄；但務必確認未受污染，且國立公園內禁止採摘。",
+    "usage_level": "傳統藥用",
+    "usage_detail": "歐亞傳統民間用於草本茶與舒緩發炎，亦為著名蜜源植物（蜂蜜香氣清甜）。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "雖非全國性紅皮書物種，但在國立公園與自然保護區內依法禁採。",
+    "image_path": "assets/images/08.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ヤナギラン"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8A%E3%82%AE%E3%83%A9%E3%83%B3"
+  },
+  {
+    "id": "09",
+    "book_name": "雛櫻",
+    "jp_name": "ヒナザクラ",
+    "scientific_name": "Primula nipponica",
+    "family_zh": "報春花科",
+    "family_jp": "サクラソウ科",
+    "in_nagano": false,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "bloom_label": "7–8月",
+    "elevation_zone": "東北高山濕原・雪田周邊",
+    "book_locations": "鳥海山、栗駒山",
+    "mountain_ids": [
+      "chokai",
+      "kurikoma"
+    ],
+    "book_summary": "日本東北代表性小型白花報春，書中點名鳥海山與栗駒山。",
+    "ecology_notes": "日本固有種（東北地方多雪山岳特有），非長野分布；常在雪溪邊緣或高層濕原群生，融雪後立即綻放。",
+    "identification_tips": "全株僅 5–15 cm 高，花瓣純白 5 裂、中央帶明亮黃心，與紅紫花的エゾコザクラ形成鮮明對比。",
+    "edibility_level": "微毒",
+    "edibility_detail": "報春花科具輕微皮膚與黏膜刺激風險，野外請勿採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "東北高山夏季賞花焦點植物。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "東北諸國定公園／國立公園內嚴禁採集與踐踏濕原。",
+    "image_path": "assets/images/09.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ヒナザクラ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%8A%E3%82%B6%E3%82%AF%E3%83%A9"
+  },
+  {
+    "id": "10",
+    "book_name": "深山萬年草",
+    "jp_name": "ミヤママンネングサ",
+    "scientific_name": "Sedum japonicum",
+    "family_zh": "景天科",
+    "family_jp": "ベンケイソウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      6,
+      7
+    ],
+    "bloom_label": "6–7月",
+    "elevation_zone": "中部喬木帶～山地乾燥岩面",
+    "book_locations": "戶隱山、八岳",
+    "mountain_ids": [
+      "togakushi",
+      "yatsugatake"
+    ],
+    "book_summary": "長野代表名山戶隱山與八岳的岩生多肉植物，開亮黃色星狀花。",
+    "ecology_notes": "貼附於日照充足的岩石與裸地，具優異耐旱能力，為戶隱山與八岳岩場常見物種。",
+    "identification_tips": "圓柱形多肉葉片緊密排列於匍匐莖上，常因日照轉紅；夏季抽出直立花莖，綻放鮮黃色 5 瓣星形小花。",
+    "edibility_level": "不可食",
+    "edibility_detail": "景天科部分品種含生物鹼可能引發腸胃不適，野外不建議食用。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "常見於日本岩生花園與屋頂綠化生態研究。",
+    "conservation_level": "一般保護",
+    "conservation_detail": "若位於戶隱山（妙高戶隱連山國立公園）或八岳自然公園內，仍須遵守禁採規定。",
+    "image_path": "assets/images/10.webp",
+    "image_credit": {
+      "author": "(c) Stephen Benigno, some rights reserved (CC BY-NC), uploaded by Stephen Benigno",
+      "license": "CC-BY-NC",
+      "platform": "iNaturalist",
+      "source_url": "https://www.inaturalist.org/taxa/491357"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%8E%E3%83%9E%E3%83%B3%E3%83%8D%E3%83%B3%E3%82%B0%E3%82%B5"
+  },
+  {
+    "id": "11",
+    "book_name": "金鈴花",
+    "jp_name": "ハクサンオミナエシ",
+    "scientific_name": "Patrinia triloba",
+    "family_zh": "忍冬科（舊敗醬科）",
+    "family_jp": "スイカズラ科（旧オミナエシ科）",
+    "in_nagano": true,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "bloom_label": "7–8月",
+    "elevation_zone": "中北部喬木帶～高山岩坡",
+    "book_locations": "中部北方（含八方尾根）",
+    "mountain_ids": [
+      "shirouma",
+      "tateyama"
+    ],
+    "book_summary": "亮黃色花團如金鈴的高山敗醬植物，盛開於白馬八方尾根與立山一帶。",
+    "ecology_notes": "長野白馬八方尾根是極具代表性的賞花點；喜排水良好的砂礫岩地，花後秋季紅葉極為豔麗。",
+    "identification_tips": "葉片 3–5 掌狀裂如楓葉（故又名コキンレイカ）；聚傘花序綻放大量明亮鮮黃色 5 裂小花，具極短花距。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無明確食用紀錄，野外不可採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "夏季黃花與秋季鮮紅秋葉皆為八方尾根代表景觀。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "白馬岳與立山均屬中部山岳國立公園，嚴禁採摘。",
+    "image_path": "assets/images/11.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ハクサンオミナエシ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%AA%E3%83%9F%E3%83%8A%E3%82%A8%E3%82%B7"
+  },
+  {
+    "id": "12",
+    "book_name": "立山金梅",
+    "jp_name": "タテヤマキンバイ",
+    "scientific_name": "Sibbaldia procumbens",
+    "family_zh": "薔薇科",
+    "family_jp": "バラ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "北阿爾卑斯高山砂礫帶",
+    "book_locations": "立山、白馬岳",
+    "mountain_ids": [
+      "tateyama",
+      "shirouma"
+    ],
+    "book_summary": "低矮貼地生長的小型黃花薔薇科植物，代表產地為立山與白馬岳。",
+    "ecology_notes": "偏愛融雪較晚的砂礫與岩場邊緣，廣布北半球寒帶高山；日本僅集中於本州中部高山與北海道。",
+    "identification_tips": "不同於深山金梅（ミヤマキンバイ）的大朵明亮黃花，立山金梅的黃色花瓣**非常小且窄，甚至比綠色萼片還短**，葉片為具 3 齒裂先端的小藍綠葉。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，不可採食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "生態學與極地／高山植物地理研究指標種。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "立山與白馬岳位於中部山岳國立公園，嚴禁採集。",
+    "image_path": "assets/images/12.webp",
+    "image_credit": {
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "platform": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sibbaldia_procumbens_RF.jpg"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4"
+  },
+  {
+    "id": "13",
+    "book_name": "深山小米草",
+    "jp_name": "ミヤマコゴメグサ",
+    "scientific_name": "Euphrasia insignis",
+    "family_zh": "列當科（舊玄參科）",
+    "family_jp": "ハマウツボ科（旧ゴマノハグサ科）",
+    "in_nagano": true,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "bloom_label": "7–8月",
+    "elevation_zone": "中北部高山草本帶",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "yatsugatake",
+      "kisokoma"
+    ],
+    "book_summary": "一年生半寄生高山草本，白底帶紫紋與黃斑的小花極富辨識度。",
+    "ecology_notes": "根系會吸收周圍禾本科與莎草科植物的水分與養分（半寄生），在長野高山草坡盛夏隨處可見。",
+    "identification_tips": "植株矮小直立，花冠白色唇形，下唇 3 裂且具有醒目的紫色細條紋與中央黃斑，花小如米粒。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，野外切勿摘食。",
+    "usage_level": "傳統藥用",
+    "usage_detail": "歐美近緣種（Eyebright）歷史上用於眼部保健草本，但日本高山種嚴禁採集入藥。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "高山草本帶保護植物，禁止採集。",
+    "image_path": "assets/images/13.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ミヤマコゴメグサ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%B3%E3%82%B4%E3%83%A1%E3%82%B0%E3%82%B5"
+  },
+  {
+    "id": "14",
+    "book_name": "白山千鳥",
+    "jp_name": "ハクサンチドリ",
+    "scientific_name": "Dactylorhiza aristata",
+    "family_zh": "蘭科",
+    "family_jp": "ラン科",
+    "in_nagano": true,
+    "bloom_months": [
+      7
+    ],
+    "bloom_label": "7月",
+    "elevation_zone": "中北部高山～亞高山草本帶",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "tateyama",
+      "rishiri",
+      "hakkoda"
+    ],
+    "book_summary": "7 月盛開的紅紫色高山蘭科代表種，唇瓣三裂如飛鳥展開。",
+    "ecology_notes": "廣布於北海道、東北與本州中部（白馬岳、立山）濕潤草地，是夏季登山最容易見到的美麗地生蘭。",
+    "identification_tips": "花序濃密呈圓錐狀紅紫色（偶見白花個體），唇瓣先端尖銳 3 裂宛如「千鳥（鴴鳥）」振翅飛翔。",
+    "edibility_level": "不可食",
+    "edibility_detail": "高山蘭科植物，切勿採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "日本夏季高山花畑的代表性地生蘭。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "蘭科植物極易遭盜採，各國立公園與地方自治體均嚴格禁採。",
+    "image_path": "assets/images/14.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ハクサンチドリ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%81%E3%83%89%E3%83%AA"
+  },
+  {
+    "id": "15",
+    "book_name": "白鮮薺",
+    "jp_name": "ミヤマハタザオ",
+    "scientific_name": "Arabidopsis kamchatica subsp. kamchatica",
+    "family_zh": "十字花科",
+    "family_jp": "アブラナ科",
+    "in_nagano": true,
+    "bloom_months": [
+      7
+    ],
+    "bloom_label": "7月",
+    "elevation_zone": "中部灌木與高山草本帶砂礫地",
+    "book_locations": "信州駒岳、日光",
+    "mountain_ids": [
+      "kisokoma",
+      "nikko"
+    ],
+    "book_summary": "書中點名信州駒岳與日光之小白花十字花科植物，7 月開花。",
+    "ecology_notes": "與擬南芥（シロイヌナズナ）同屬，是高山環境適應與異源多倍體進化的重要研究模式種。經核對與近緣種ハクサンハタザオ之差異：本種長角果直線狀且種子具窄翼。",
+    "identification_tips": "白色 4 瓣小花，偶帶淡紫暈；基生葉成蓮座狀羽裂。關鍵分辨：ミヤマハタザオ的**種子具窄翼、果莢不呈念珠狀收縮**；ハクサンハタザオ（*A. halleri* subsp. *gemmifera*）果莢呈念珠狀收縮且種子無翼。",
+    "edibility_level": "不可食",
+    "edibility_detail": "高山小型十字花科野生種，無食用價值且受保護。",
+    "usage_level": "無紀錄",
+    "usage_detail": "植物學演化與基因體學研究之重要指標植物。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "位於中央阿爾卑斯與日光國立公園保護範圍內，禁止採集。",
+    "image_path": "assets/images/15.webp",
+    "image_credit": {
+      "author": "NPS / Jacob W. Frank, Denali National Park and Preserve",
+      "license": "Public domain",
+      "platform": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arabidopsis_lyrata_subsp._kamchatica_(7833310128).jpg"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%8F%E3%82%BF%E3%82%B6%E3%82%AA"
+  },
+  {
+    "id": "16",
+    "book_name": "竹縞蘭",
+    "jp_name": "タケシマラン",
+    "scientific_name": "Streptopus streptopoides",
+    "family_zh": "百合科",
+    "family_jp": "ユリ科",
+    "in_nagano": true,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "bloom_label": "7–8月",
+    "elevation_zone": "中北部喬木帶針葉林下",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "kisokoma",
+      "yatsugatake"
+    ],
+    "book_summary": "棲息於亞高山陰暗針葉林床，垂掛細小紅花與鮮紅漿果。",
+    "ecology_notes": "長野亞高山帶（如八岳、白馬、木曾駒岳林下）常見，喜愛苔蘚覆蓋的半陰林床。",
+    "identification_tips": "葉片互生具平行脈，葉柄無明顯彎折；小花藏於葉腋下方呈淡黃帶暗紫紅色，夏末結出光亮鮮紅球形漿果。",
+    "edibility_level": "微毒",
+    "edibility_detail": "紅色漿果常被誤認為野莓，但百合科（廣義）野果多帶刺激性或毒性風險，切勿試食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "亞高山林下生態與鳥類傳播種子指標種。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "林床原生植物，自然公園內禁止採摘。",
+    "image_path": "assets/images/16.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/タケシマラン"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%82%B7%E3%83%9E%E3%83%A9%E3%83%B3"
+  },
+  {
+    "id": "17",
+    "book_name": "雌阿寒衾",
+    "jp_name": "メアカンフスマ",
+    "scientific_name": "Arenaria merckioides var. merckioides",
+    "family_zh": "石竹科",
+    "family_jp": "ナデシコ科",
+    "in_nagano": false,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "北海道～東北火山砂礫帶",
+    "book_locations": "雌阿寒岳、鳥海山",
+    "mountain_ids": [
+      "meakan",
+      "chokai"
+    ],
+    "book_summary": "以雌阿寒岳命名的稀有火山砂礫植物，開純白精緻 5 瓣花。",
+    "ecology_notes": "日本特產級稀有高山植物，僅分布於雌阿寒岳、大雪山系、知床及東北少數火山（如鳥海山）的不穩定砂礫坡。",
+    "identification_tips": "成墊狀貼地鋪展如「衾（棉被）」，肉質細葉密生；白色花朵 5 瓣圓潤如梅花，花萼帶短毛。",
+    "edibility_level": "不可食",
+    "edibility_detail": "稀有保育種，嚴禁採食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "極具火山生態演化價值的指標種。",
+    "conservation_level": "環境省紅皮書 VU",
+    "conservation_detail": "日本環境省紅皮書絕滅危惧 II 類（VU），阿寒摩周國立公園內嚴格保護禁採。",
+    "image_path": "assets/images/17.webp",
+    "image_credit": {
+      "author": "(c) 海野ふる子, some rights reserved (CC BY-NC), uploaded by 海野ふる子",
+      "license": "CC-BY-NC",
+      "platform": "iNaturalist",
+      "source_url": "https://www.inaturalist.org/taxa/840198"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%82%AB%E3%83%B3%E3%83%95%E3%82%B9%E3%83%9E"
+  },
+  {
+    "id": "18",
+    "book_name": "筑紫芹",
+    "jp_name": "ツクシボウフウ",
+    "scientific_name": "Pimpinella thellungiana var. gustavohegiana",
+    "family_zh": "繖形科",
+    "family_jp": "セリ科",
+    "in_nagano": false,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "九州火山高原草原",
+    "book_locations": "九州（大分）",
+    "mountain_ids": [
+      "kuju"
+    ],
+    "book_summary": "書中唯一收錄的九州（大分）草本代表，8 月開花之繖形科極稀有種。",
+    "ecology_notes": "大分縣（九重、由布鶴見火山高原）特產稀有種，因草原開發、植林與自然演替導致棲地急劇萎縮。",
+    "identification_tips": "複繖形花序開白色小花，葉片羽狀細裂；外觀易與其他繖形科混同，野外識別須特別謹慎。",
+    "edibility_level": "不明・禁試",
+    "edibility_detail": "⚠️ 繖形科含水毒芹（ドクゼリ）等劇毒混淆種風險，且本種本身為極危滅絕物種，絕對禁止採摘試食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "無合法藥用／食用利用紀錄。",
+    "conservation_level": "環境省紅皮書 EN",
+    "conservation_detail": "環境省紅皮書 **絕滅危惧 IB 類（EN）**、大分縣紅皮書 **IA 類（CR）**，屬極高保護等級稀有植物。",
+    "image_path": "assets/images/18.webp",
+    "image_credit": {
+      "author": "(c) Urgamal Magsar, some rights reserved (CC BY), uploaded by Urgamal Magsar",
+      "license": "CC-BY",
+      "platform": "iNaturalist",
+      "source_url": "https://www.inaturalist.org/taxa/1255043"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%AF%E3%82%B7%E3%83%9C%E3%82%A6%E3%83%95%E3%82%A6"
+  },
+  {
+    "id": "19",
+    "book_name": "御山豌豆",
+    "jp_name": "オヤマノエンドウ",
+    "scientific_name": "Oxytropis japonica",
+    "family_zh": "豆科",
+    "family_jp": "マメ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "中部高山帶砂礫風衝地",
+    "book_locations": "信州駒岳、白馬岳、八岳",
+    "mountain_ids": [
+      "kisokoma",
+      "shirouma",
+      "yatsugatake"
+    ],
+    "book_summary": "長野核心名山（信州駒岳、白馬岳、八岳）最具代表性的紫花豆科高山植物。",
+    "ecology_notes": "日本固有高山植物，偏好海拔 2,500m 以上裸露礫石與風衝草地，是夏季長野高山健行的明星花種。",
+    "identification_tips": "羽狀複葉密被銀白色絹毛以防紫外線與失水；濃紫紅色蝶形花數朵聚生於直立花莖頂端。",
+    "edibility_level": "有毒",
+    "edibility_detail": "棘豆屬（Oxytropis）植物常含生物鹼（如苦馬豆素類毒素），具有神經與內臟毒性風險，嚴禁誤食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "日本高山生態象徵植物之一，供登山遠觀欣賞。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "中部山岳、中央阿爾卑斯與南阿爾卑斯等國立公園嚴格禁止採摘。",
+    "image_path": "assets/images/19.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/オヤマノエンドウ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8E%E3%82%A8%E3%83%B3%E3%83%89%E3%82%A6"
+  },
+  {
+    "id": "20",
+    "book_name": "岩菖蒲",
+    "jp_name": "イワショウブ",
+    "scientific_name": "Triantha japonica",
+    "family_zh": "岩菖蒲科（舊百合科）",
+    "family_jp": "チシマゼキショウ科（旧ユリ科）",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "中部高層濕原・濕潤草本帶",
+    "book_locations": "山中溫泉",
+    "mountain_ids": [
+      "tateyama",
+      "oze",
+      "shirouma"
+    ],
+    "book_summary": "棲息於濕原與岩濕地的白花植物，花莖密生黏性腺毛。",
+    "ecology_notes": "廣布本州中部以北（尾瀨、立山、白馬周邊濕原）。研究發現其花莖分泌黏液可黏捕小型飛蟲，近緣種已被確認具有食蟲植物特徵（偽食蟲／黏捕保護）。",
+    "identification_tips": "劍形葉基生如菖蒲；總狀花序開純白 6 瓣小花，觸摸花莖上部常有明顯黏感（故又名ムシトリゼキショウ）。",
+    "edibility_level": "有毒",
+    "edibility_detail": "具刺激性且部分文獻警示不可食用，野外切勿採食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "近年成為食蟲生態演化研究的注目物種。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "濕原指標物種，國立公園內禁採與禁離木道。",
+    "image_path": "assets/images/20.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/イワショウブ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%B7%E3%83%A7%E3%82%A6%E3%83%96"
+  },
+  {
+    "id": "21",
+    "book_name": "岩桔梗",
+    "jp_name": "イワギキョウ",
+    "scientific_name": "Campanula lasiocarpa",
+    "family_zh": "桔梗科",
+    "family_jp": "キキョウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "中北部高山砂礫與岩隙帶",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "kisokoma",
+      "yatsugatake",
+      "ontake"
+    ],
+    "book_summary": "盛夏於岩礫縫隙間傲然綻放的藍紫色大鐘花。",
+    "ecology_notes": "廣泛見於長野四大名山（白馬、木曾駒岳、八岳、御嶽）的山頂裸岩地帶，是強風低溫環境的適應典範。",
+    "identification_tips": "與近緣種チシマギキョウ分辨：岩桔梗花冠內側**無明顯長絨毛**、花瓣裂片較尖且花朵多斜向上方開放；チシマギキョウ花緣密生白絨毛。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，屬高山觀賞保護種。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "夏季日本阿爾卑斯稜線最經典的紫藍花影。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "高山帶嚴格保護植物，禁止採摘。",
+    "image_path": "assets/images/21.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/イワギキョウ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AE%E3%82%AD%E3%83%A7%E3%82%A6"
+  },
+  {
+    "id": "22",
+    "book_name": "深山金梅",
+    "jp_name": "ミヤマキンバイ",
+    "scientific_name": "Potentilla matsumurae",
+    "family_zh": "薔薇科",
+    "family_jp": "バラ科",
+    "in_nagano": true,
+    "bloom_months": [
+      7
+    ],
+    "bloom_label": "7月",
+    "elevation_zone": "中北部高山草本帶～砂礫地",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "kisokoma",
+      "tateyama",
+      "ontake"
+    ],
+    "book_summary": "花色耀眼如梅的五瓣鮮黃高山薔薇，為夏季阿爾卑斯草坡主角。",
+    "ecology_notes": "廣泛分布於白馬岳、立山、木曾駒岳與御嶽山，耐強風貧瘠，常成片點綴山坡形成金色花氈。",
+    "identification_tips": "對照立山金梅：深山金梅為 **3 出複葉、鋸齒深鋭**，鮮黃色 5 瓣花較大（直徑約 1.5–2 cm），花瓣基部呈明顯心形凹缺。",
+    "edibility_level": "不可食",
+    "edibility_detail": "無食用紀錄，切勿採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "高山帶最重要的代表性黃花景觀種。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "各國立公園內禁止採集。",
+    "image_path": "assets/images/22.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ミヤマキンバイ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4"
+  },
+  {
+    "id": "23",
+    "book_name": "深山龍膽",
+    "jp_name": "ミヤマリンドウ",
+    "scientific_name": "Gentiana nipponica",
+    "family_zh": "龍膽科",
+    "family_jp": "リンドウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "中北部高山濕地與草本帶",
+    "book_locations": "中部北方",
+    "mountain_ids": [
+      "shirouma",
+      "kisokoma",
+      "tateyama",
+      "oze"
+    ],
+    "book_summary": "藍紫色花朵隨日照開閉的精緻高山龍膽，8 月盛開於濕潤草坡。",
+    "ecology_notes": "常見於白馬岳、木曾駒岳、立山與尾瀨一帶，對光線溫度敏感，陰雨天或傍晚花朵會自動閉合保護花粉。",
+    "identification_tips": "植株低矮（5–12 cm），卵形小葉對生；花冠深藍紫色漏斗形，**花裂片間具有明顯副裂片（像多出 5 片小花瓣）**，花喉帶細白紋。",
+    "edibility_level": "不可食",
+    "edibility_detail": "龍膽科含強烈苦味苷類，過量刺激腸胃，野外不可隨意採食。",
+    "usage_level": "傳統藥用",
+    "usage_detail": "同科龍膽屬根部傳統作健胃苦味藥，但高山種受嚴格保護禁採。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "高山濕原與草本帶保護植物，依法禁採。",
+    "image_path": "assets/images/23.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ミヤマリンドウ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6"
+  },
+  {
+    "id": "24",
+    "book_name": "利尻黃耆",
+    "jp_name": "リシリゲンゲ",
+    "scientific_name": "Oxytropis campestris subsp. rishiriensis",
+    "family_zh": "豆科",
+    "family_jp": "マメ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "高山山頂風衝砂礫地",
+    "book_locations": "利尻山、白馬岳",
+    "mountain_ids": [
+      "rishiri",
+      "shirouma"
+    ],
+    "book_summary": "書中並列利尻山與長野白馬岳的珍貴豆科高山植物，8 月開淡黃花。",
+    "ecology_notes": "主要分布於北海道利尻山（本州白馬岳一帶亦有極稀有記錄與對應棘豆族群）；與下垂花序的リシリオウギ（*Astragalus frigidus*）不同，本種花序上仰。",
+    "identification_tips": "淡黃白色蝶形花直立簇生於花莖頂端，全株羽狀複葉具細毛，與白花或紫花的オヤマノエンドウ區別明顯。",
+    "edibility_level": "有毒",
+    "edibility_detail": "棘豆屬（Oxytropis）具潛在生物鹼毒性，嚴禁誤食。",
+    "usage_level": "無紀錄",
+    "usage_detail": "重要高山隔離分布保育物種。",
+    "conservation_level": "環境省紅皮書 VU",
+    "conservation_detail": "日本環境省第 5 次紅皮書列為 **絕滅危惧 II 類（VU）**（原為 EN），嚴禁採摘。",
+    "image_path": "assets/images/24.webp",
+    "image_credit": {
+      "author": "(c) Andy Fyon, some rights reserved (CC BY-NC), uploaded by Andy Fyon",
+      "license": "CC-BY-NC",
+      "platform": "iNaturalist",
+      "source_url": "https://www.inaturalist.org/taxa/154238"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B7%E3%83%AA%E3%82%B2%E3%83%B3%E3%82%B2"
+  },
+  {
+    "id": "25",
+    "book_name": "深山曙草",
+    "jp_name": "ミヤマアケボノソウ",
+    "scientific_name": "Swertia perennis subsp. cuspidata",
+    "family_zh": "龍膽科",
+    "family_jp": "リンドウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "高山濕潤岩陰・雪溪邊緣",
+    "book_locations": "信州駒岳、白馬岳、早池峰",
+    "mountain_ids": [
+      "kisokoma",
+      "shirouma",
+      "hayachine"
+    ],
+    "book_summary": "長野信州駒岳與白馬岳代表名花，暗紫褐色星狀花瓣綴有精緻斑點。",
+    "ecology_notes": "偏愛冷涼潮濕的溪流岩縫與雪田旁，常見於信州駒岳、白馬岳及岩手縣早池峰山。",
+    "identification_tips": "花色呈獨特的暗黑紫色（遠看近黑紫，近看極精緻），5 枚花瓣尖長星形展開，基部具明顯深紫脈紋與蜜腺斑點。",
+    "edibility_level": "不可食",
+    "edibility_detail": "龍膽科苦味草本，無食用價值且易刺激腸胃。",
+    "usage_level": "無紀錄",
+    "usage_detail": "以稀有奇特的花色成為長野高山攝影愛好者追尋目標。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "分布稀少，位於中央／北阿爾卑斯及早池峰保護區內嚴格禁採。",
+    "image_path": "assets/images/25.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/ミヤマアケボノソウ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%A2%E3%82%B1%E3%83%9C%E3%83%8E%E3%82%BD%E3%82%A6"
+  },
+  {
+    "id": "26",
+    "book_name": "立山龍膽",
+    "jp_name": "タテヤマリンドウ",
+    "scientific_name": "Gentiana thunbergii var. minor",
+    "family_zh": "龍膽科",
+    "family_jp": "リンドウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      7,
+      8
+    ],
+    "bloom_label": "7–8月",
+    "elevation_zone": "高山高層濕原・泥炭地",
+    "book_locations": "越中立山、清水峠、尾瀨平",
+    "mountain_ids": [
+      "tateyama",
+      "oze",
+      "shirouma"
+    ],
+    "book_summary": "棲息於高層濕原的淡藍紫或純白色迷你龍膽，常與草苔相伴。",
+    "ecology_notes": "是平地春龍膽（ハルリンドウ）的高山變種，於立山、尾瀨及長野北部濕地（如池塘濕原）7–8 月開花。",
+    "identification_tips": "花色較深山龍膽淡（多呈淡粉藍或純白，花喉帶細紋），同樣隨陽光盛開、陰雨閉合，株形極為嬌小。",
+    "edibility_level": "不可食",
+    "edibility_detail": "濕原龍膽科植物，不可採食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "日本高山濕原生態導覽明星物種。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "高層濕原生態極脆弱，嚴格禁止離開木道或採摘。",
+    "image_path": "assets/images/26.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/タテヤマリンドウ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6"
+  },
+  {
+    "id": "27",
+    "book_name": "大櫻草",
+    "jp_name": "オオサクラソウ",
+    "scientific_name": "Primula jesoana",
+    "family_zh": "報春花科",
+    "family_jp": "サクラソウ科",
+    "in_nagano": true,
+    "bloom_months": [
+      8
+    ],
+    "bloom_label": "8月",
+    "elevation_zone": "中北部亞高山～高山濕潤草本帶",
+    "book_locations": "御嶽山、白馬岳、北海道",
+    "mountain_ids": [
+      "ontake",
+      "shirouma",
+      "meakan"
+    ],
+    "book_summary": "長野御嶽山與白馬岳代表性大型報春花，如野櫻般層層綻放。",
+    "ecology_notes": "喜歡林緣濕地與雪融溪畔，從北海道至長野中部高山（御嶽山、白馬岳）均有分布。",
+    "identification_tips": "株高可達 30–50 cm（較蝦夷子櫻、雛櫻大型許多），圓腎形葉片掌狀 7–9 淺裂如楓葉；花莖上層層排列鮮濃桃紅紫色 5 瓣花。",
+    "edibility_level": "微毒",
+    "edibility_detail": "報春花科腺毛含刺激物質（櫻草醌類），部分人觸碰汁液恐引起接觸性皮膚炎，嚴禁誤食。",
+    "usage_level": "觀賞園藝",
+    "usage_detail": "日本高山最具華麗氣質的原生櫻草之一。",
+    "conservation_level": "國立公園禁採",
+    "conservation_detail": "受各國立公園與山野草保護條例管制，嚴禁採摘。",
+    "image_path": "assets/images/27.webp",
+    "image_credit": {
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA (check source)",
+      "platform": "Wikimedia Commons (via Wikipedia JA)",
+      "source_url": "https://ja.wikipedia.org/wiki/オオサクラソウ"
+    },
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%BD%E3%82%A6"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "日本高山植物圖鑑與長野互動地圖",
+  "short_name": "長野高山植物",
+  "description": "收錄《牧野富太郎と、山》27 種七、八月主力高山植物，含日本與長野縣引線互動地圖、三軌安全徽章與離線圖鑑。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F4EC",
+  "theme_color": "#2F5D46",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
