@@ -3,28 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>日本高山植物圖鑑與長野互動地圖</title>
-  <meta name="description" content="源自《牧野富太郎と、山》27 種七、八月主力高山植物互動圖鑑與長野縣引線地圖，支援手機與電腦離線檢視。" />
-  <meta name="theme-color" content="#2F5D46" />
+  <title>日本高山植物圖鑑與長野互動地圖｜繪本親子版 v1.2</title>
+  <meta name="description" content="源自《牧野富太郎と、山》27 種七、八月主力高山植物雙層繪本親子圖鑑與長野縣兩段式互動地圖，支援手機與電腦離線檢視。" />
+  <meta name="theme-color" content="#4F7955" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" href="assets/icons/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1.4" />
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a class="brand" href="#/">
-        <img src="assets/icons/icon-192.png" alt="" class="brand-icon" width="36" height="36" />
-        <div>
+      <a class="brand" href="#/" id="brand-home">
+        <img src="assets/icons/icon-192.png" alt="" class="brand-icon" width="32" height="32" />
+        <div class="brand-text">
           <h1 class="brand-title">日本高山植物圖鑑</h1>
-          <p class="brand-sub">長野縣互動地圖 ・《牧野富太郎と、山》27 種</p>
+          <p class="brand-sub">長野縣互動地圖 ・ 繪本親子版（27 種）</p>
         </div>
       </a>
       <nav class="mode-nav" aria-label="主要切換">
-        <button class="mode-btn active" data-route="#/" id="btn-japan">日本全圖</button>
-        <button class="mode-btn" data-route="#/nagano" id="btn-nagano">放大長野縣</button>
-        <button class="mode-btn" data-route="#/gallery" id="btn-gallery">全部 27 種圖鑑牆</button>
+        <button class="mode-btn active" type="button" data-route="#/" id="btn-japan">日本全圖</button>
+        <button class="mode-btn" type="button" data-route="#/nagano" id="btn-nagano">長野縣</button>
+        <button class="mode-btn" type="button" data-route="#/gallery" id="btn-gallery">全部 27 種</button>
       </nav>
     </div>
   </header>
@@ -32,26 +35,28 @@
   <main class="main-shell">
     <!-- Map View -->
     <section id="map-view" class="view active" aria-label="互動引線地圖">
-      <div class="map-stage">
+      <div class="map-stage" id="map-stage">
         <div class="map-card">
           <div class="map-toolbar">
             <div class="map-legend">
-              <span class="legend-item"><span class="swatch swatch-nagano"></span>長野縣高亮（5 座核心名山）</span>
-              <span class="legend-item"><span class="swatch swatch-other"></span>日本其他代表山岳</span>
+              <span class="legend-item"><span class="swatch swatch-nagano"></span>長野縣・5 座名山</span>
+              <span class="legend-item"><span class="swatch swatch-other"></span>其他區域</span>
             </div>
-            <p class="map-hint">點選圓點或標籤查看該山岳植物清單</p>
+            <button id="map-back-japan" class="map-back-chip" type="button" hidden>← 回到日本全圖</button>
+            <p id="map-hint" class="map-hint">點「長野縣」放大看 5 座名山，或點各區探索</p>
           </div>
           <div id="map-container" class="map-container">
-            <svg id="japan-map" viewBox="0 0 1000 760" role="img" aria-label="日本與長野縣高山植物引線互動地圖"></svg>
+            <svg id="japan-map" viewBox="0 0 1000 760" role="img" aria-label="日本與長野縣兩段式高山植物互動地圖"></svg>
           </div>
         </div>
 
-        <!-- Slide Drawer: bottom sheet on mobile, right panel on desktop -->
         <aside id="mountain-drawer" class="drawer" aria-hidden="true" aria-label="山岳植物清單">
+          <div class="drawer-handle" aria-hidden="true"><span></span></div>
           <div class="drawer-header">
-            <div>
+            <div class="drawer-head-text">
+              <button id="drawer-back-region" class="drawer-back-btn" type="button" hidden>← 回到區域山岳清單</button>
               <span id="drawer-badge" class="pill-badge"></span>
-              <h2 id="drawer-title" class="drawer-title">請選擇山岳</h2>
+              <h2 id="drawer-title" class="drawer-title">請選擇區域或山岳</h2>
               <p id="drawer-meta" class="drawer-meta"></p>
             </div>
             <button id="drawer-close" class="icon-btn" type="button" aria-label="關閉面板">✕</button>
@@ -80,7 +85,7 @@
             <option value="8">8 月開花</option>
           </select>
           <select id="filter-edibility" aria-label="篩選可食性與毒性">
-            <option value="">全部可食／毒性</option>
+            <option value="">全部能不能吃</option>
             <option value="可食（注意確認）">🍽️ 可食（注意確認）</option>
             <option value="不可食">不可食</option>
             <option value="微毒">微毒</option>
@@ -100,22 +105,29 @@
       <div id="gallery-grid" class="gallery-grid"></div>
     </section>
 
-    <!-- Plant Detail View -->
+    <!-- Double-Layer Picture-Book Plant Detail View -->
     <section id="detail-view" class="view" aria-label="植物詳情頁">
       <div class="detail-topbar">
-        <button id="detail-back" class="ghost-btn" type="button">← 返回圖鑑</button>
-        <button id="detail-share" class="share-btn" type="button">複製分享連結（傳 LINE）</button>
+        <button id="detail-back" class="detail-back-btn" type="button">← 返回</button>
+        <div class="detail-topbar-title">
+          <span id="detail-top-name" class="top-name"></span>
+          <span id="detail-top-jp" class="top-jp"></span>
+        </div>
+        <div class="detail-topbar-actions">
+          <button id="detail-share" class="icon-pill-btn" type="button" title="複製分享連結（傳 LINE）" aria-label="複製分享連結">🔗</button>
+          <button id="detail-home" class="icon-pill-btn" type="button" title="回到首頁" aria-label="回到首頁">🏠</button>
+        </div>
       </div>
-      <article id="detail-content" class="detail-card"></article>
+      <article id="detail-content" class="detail-layout"></article>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="site-footer">
     <p>資料來源：《牧野富太郎と、山》（中譯本）p.46–56・環境省第 5 次紅皮書・Wikipedia JA</p>
     <p>照片皆為 Wikimedia Commons / iNaturalist 開放授權，點擊各植物詳情頁可查看攝影者與授權來源。</p>
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=1.4" defer></script>
 </body>
 </html>
