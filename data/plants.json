@@ -36,7 +36,49 @@
       "platform": "iNaturalist",
       "source_url": "https://www.inaturalist.org/taxa/850973"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "shrub",
+        "rocky_slope"
+      ],
+      "looks_like": "像一排亮晶晶的小鏡子葉片上，掛著粉紅色剪紙小鈴鐺！",
+      "height_cm_range": [
+        8,
+        15
+      ],
+      "height_compare": "大概跟你的手掌一樣高",
+      "height_tier": "finger",
+      "superpower": "常綠葉子冬天也不怕冷，雪一融化就能搶先開出粉紅流蘇花！",
+      "bloom_months": [
+        6,
+        7
+      ],
+      "taiwan_link": "台灣目前沒有同屬「岩梅科」的原生植物喔！因為日本位於較高緯度且冬季豪雪厚實，這群小鏡子葉片專門適應日本海側的深雪氣候。"
+    },
+    "adult_notes": {
+      "scientific_name": "Schizocodon ilicifolius",
+      "family": "岩梅科（イワウメ科）",
+      "book_summary": "小型岩鏡，花期 6–7 月，常見於日本中部山區灌木帶與岩壁旁。",
+      "ecology_detail": "廣布於本州中部以北至長野阿爾卑斯（白馬岳、八岳、木曾駒岳）的林緣與濕潤岩坡，常形成低矮常綠地被。（辨識重點：葉片較岩鏡（イワカガミ）更小、革質光亮，葉緣鋸齒尖銳；花瓣先端細裂如流蘇，多為淡粉紅，亦有白花型（シロバナコイワカガミ）。）",
+      "lookalike_toxicity_warning": "葉片厚硬帶澀，與岩鏡（イワカガミ）外型相近，差別在葉緣鋸齒較少且株形更嬌小；不可食用。",
+      "red_list_status": "國立公園禁採｜多分布於中部山岳、南阿爾卑斯等國立公園特別保護區，依法禁止採摘或挖掘。",
+      "medicinal_or_horticulture": "觀賞園藝｜日本知名高山觀賞植物（山野草），但野外族群受嚴格保護。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：コイワカガミ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "02",
@@ -73,7 +115,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/イワウチワ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%A6%E3%83%81%E3%83%AF"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%A6%E3%83%81%E3%83%AF",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "forest",
+        "cliff"
+      ],
+      "looks_like": "像一把迷你圓圓的小團扇，插在森林岩壁上！",
+      "height_cm_range": [
+        10,
+        18
+      ],
+      "height_compare": "大概跟一罐小養樂多差不多高",
+      "height_tier": "bottle",
+      "superpower": "每支花梗只開一朵精緻粉紅小喇叭，專門長在半遮陰的濕潤岩縫！",
+      "bloom_months": [
+        6,
+        7
+      ],
+      "taiwan_link": "台灣沒有岩團扇這群岩梅科植物。1896 年牧野富太郎來台調查時發現的台灣山林生態，與日本雪國森林的耐陰植物各有不同演化路徑。"
+    },
+    "adult_notes": {
+      "scientific_name": "Schizocodon uniflorus",
+      "family": "岩梅科（イワウメ科）",
+      "book_summary": "棲息於中部喬木帶林下的早夏開花岩梅科植物，葉形如小型圓團扇。",
+      "ecology_detail": "分布於日本海側至長野北部（戶隱山等）及日光山地，偏好半遮陰、排水良好且保濕的林床與岩隙。（辨識重點：葉片近圓形、先端微凹如團扇，葉緣淺波狀齒（不同於岩鏡的銳鋸齒）；每支花莖通常僅頂生 1 朵淡粉紅色漏斗狀花。）",
+      "lookalike_toxicity_warning": "與岩鏡、姬岩鏡同科，葉緣為淺波狀齒而非尖銳鋸齒；無食用紀錄，嚴禁誤食或挖掘。",
+      "red_list_status": "國立公園禁採｜生長緩慢，部分地區列為都道縣級稀有種，國立公園內嚴禁採集。",
+      "medicinal_or_horticulture": "觀賞園藝｜深受日本山野草愛好者喜愛，常於早春至初夏賞花。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：イワウチワ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%A6%E3%83%81%E3%83%AF"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "03",
@@ -112,7 +196,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/イワカガミ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "peak",
+        "rocky_slope"
+      ],
+      "looks_like": "像擦得亮亮的綠色圓鏡子，撐起一串粉色紙花燈籠！",
+      "height_cm_range": [
+        10,
+        20
+      ],
+      "height_compare": "跟小水壺差不多高",
+      "height_tier": "bottle",
+      "superpower": "到了秋天，它那亮晶晶的葉子還會變成超美的鮮紅色！",
+      "bloom_months": [
+        6,
+        7
+      ],
+      "taiwan_link": "台灣高山沒有岩梅科家族，但台灣高山的紅毛杜鵑等植物，同樣靠著革質厚葉來抵抗高山強風與紫外線。"
+    },
+    "adult_notes": {
+      "scientific_name": "Schizocodon soldanelloides",
+      "family": "岩梅科（イワウメ科）",
+      "book_summary": "葉面光亮如鏡、花緣細裂的岩梅科代表種，常見於中北部高山帶。",
+      "ecology_detail": "廣布於北海道至本州（白馬岳、木曾駒岳、立山、日光），適應多雪環境，融雪後迅速抽出花莖開花。（辨識重點：常綠革質圓葉具光澤（故名「鏡」），葉緣鋸齒明顯且多於姬岩鏡；花莖頂端通常著生 3～6 朵下垂粉紅花，花瓣邊緣深裂如剪紙。）",
+      "lookalike_toxicity_warning": "無毒性強報，但屬於國立公園保護花卉，與不可食用之山林草本相同，請勿採摘試食。",
+      "red_list_status": "國立公園禁採｜分布於多處國立公園高山帶，禁止採摘與踩踏。",
+      "medicinal_or_horticulture": "觀賞園藝｜著名日本高山代表花卉，秋季葉片常轉為鮮紅。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：イワカガミ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AB%E3%82%AC%E3%83%9F"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "04",
@@ -148,7 +274,47 @@
       "platform": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Veenmosorchis_-_bog_orchid_-_Hammarbya_paludosa_2.tif"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%81%E3%83%A9%E3%83%B3"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%81%E3%83%A9%E3%83%B3",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 極稀有保育蘭，不能碰"
+      },
+      "terrains": [
+        "wetland"
+      ],
+      "looks_like": "像躲在水苔地毯裡、只有指甲大小的小綠精靈！",
+      "height_cm_range": [
+        5,
+        15
+      ],
+      "height_compare": "跟手指頭差不多高，很難發現！",
+      "height_tier": "finger",
+      "superpower": "必須和濕原裡的特定地下小真菌當好朋友，才能在水苔裡順利長大！",
+      "bloom_months": [
+        7
+      ],
+      "taiwan_link": "台灣的高山與亞高山濕地也有珍貴的小型地生蘭，但日本北方寒帶濕原特有的谷地蘭無法適應台灣氣候，兩地濕地同樣非常脆弱。"
+    },
+    "adult_notes": {
+      "scientific_name": "Hammarbya paludosa",
+      "family": "蘭科（ラン科）",
+      "book_summary": "極小型濕原蘭科植物，7 月開花，書中點名日光與八甲田山。",
+      "ecology_detail": "僅生長於保存完好的高層濕原水苔（ミズゴケ）之間，依賴特定菌根菌共生，對濕原乾燥化與人為干擾極度敏感。（辨識重點：株高僅 5–15 cm，全株黃綠色極不顯眼，花朵微小呈淡綠黃色，唇瓣朝上，不仔細貼近濕原難以察覺。）",
+      "lookalike_toxicity_warning": "蘭科極度稀有種（環境省 EN），禁止踩踏濕原接近與任何採集行為。",
+      "red_list_status": "環境省紅皮書 EN｜日本環境省紅皮書絕滅危惧 IB 類（EN），各地亦多列為 CR/絕滅種，嚴禁接近踩踏濕原與採集。",
+      "medicinal_or_horticulture": "無紀錄｜無藥用或合法園藝用途，人工極難栽培，野外盜採會直接導致滅絕。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ヤチラン",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%81%E3%83%A9%E3%83%B3"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "05",
@@ -183,7 +349,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/エゾコザクラ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%BE%E3%82%B3%E3%82%B6%E3%82%AF%E3%83%A9"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%BE%E3%82%B3%E3%82%B6%E3%82%AF%E3%83%A9",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 汁液會刺激皮膚，不能吃"
+      },
+      "terrains": [
+        "meadow",
+        "peak"
+      ],
+      "looks_like": "像鋪在雪地邊邊的一朵朵桃紅色小櫻花！",
+      "height_cm_range": [
+        5,
+        15
+      ],
+      "height_compare": "比你的大拇指再高一點點",
+      "height_tier": "finger",
+      "superpower": "雪剛剛融化還冷颼颼的時候，它就立刻鋪成整片粉紅地毯！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣位於亞熱帶高山，沒有北海道雪田特有的蝦夷子櫻；不過台灣中高海拔在春季也能看到櫻草家族的遠房親戚。"
+    },
+    "adult_notes": {
+      "scientific_name": "Primula cuneifolia",
+      "family": "報春花科（サクラソウ科）",
+      "book_summary": "代表北海道與千島列島北方植物相的報春花，8 月於雪田邊盛開。",
+      "ecology_detail": "非長野分布種，為利尻山、大雪山系雪田跡的代表性群落植物；本州對應近緣種為ハクサンコザクラ。（辨識重點：葉片楔形倒卵形、先端具鋸齒；花冠鮮桃紅紫色，5 瓣各深裂成 2 裂片，花心常帶黃色眼點。）",
+      "lookalike_toxicity_warning": "報春花科（サクラソウ科）部分物種含櫻草醌（primin）等刺激物質，可能引發接觸性皮膚炎或腸胃不適，不可食用或揉搓汁液。",
+      "red_list_status": "國立公園禁採｜利尻禮文佐呂別國立公園等地區依法嚴禁採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜北海道高山花畑指標物種，具極高生態觀賞價值。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：エゾコザクラ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%BE%E3%82%B3%E3%82%B6%E3%82%AF%E3%83%A9"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "06",
@@ -220,7 +427,48 @@
       "platform": "iNaturalist",
       "source_url": "https://www.inaturalist.org/taxa/504007"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%B7%E3%83%A3%E3%82%B8%E3%83%B3"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%B7%E3%83%A3%E3%82%B8%E3%83%B3",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "meadow",
+        "rocky_slope"
+      ],
+      "looks_like": "像一串掛在草坡上、會隨風搖晃的紫色小風鈴！",
+      "height_cm_range": [
+        15,
+        35
+      ],
+      "height_compare": "大概跟你的水壺一樣高",
+      "height_tier": "bottle",
+      "superpower": "藍紫色的鐘形花垂下來，可以保護裡面的花粉不被雨水淋濕喔！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣也有超可愛的同屬親戚——「玉山沙參」（Adenophora uehatae），同樣在玉山、合歡山等高海拔綻放紫藍色小風鈴！"
+    },
+    "adult_notes": {
+      "scientific_name": "Adenophora nikoensis",
+      "family": "桔梗科（キキョウ科）",
+      "book_summary": "8 月開花於中部高山草本帶，書中特別提及日光產地及罕見白花型。",
+      "ecology_detail": "分布於東北南部至本州中部（含日光、長野白馬岳與八岳）的草地與岩礫坡，為日本固有高山沙參屬植物。（辨識重點：株形纖細低矮，莖葉細長；花朵垂吊呈青紫色鐘形，花柱突出花冠外或近等長，偶見白花變異個體（シロバナヒメシャジン）。）",
+      "lookalike_toxicity_warning": "平地近緣沙參嫩葉曾作山菜，但高山種容易與其他藍紫花（如部分有毒草本）混淆且屬保育範圍，嚴禁採食。",
+      "red_list_status": "國立公園禁採｜多位於國立公園高山草本帶，禁止採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜盛夏高山草坡最具代表性的藍紫色鐘花植物之一。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ヒメシャジン",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A1%E3%82%B7%E3%83%A3%E3%82%B8%E3%83%B3"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "07",
@@ -256,7 +504,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/チシマクモマグサ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%B7%E3%83%9E%E3%82%AF%E3%83%A2%E3%83%9E%E3%82%B0%E3%82%B5"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%B7%E3%83%9E%E3%82%AF%E3%83%A2%E3%83%9E%E3%82%B0%E3%82%B5",
+    "kids_card": {
+      "edible_badge": {
+        "level": "inedible",
+        "label": "❌ 保護高山花，不能吃喔"
+      },
+      "terrains": [
+        "rocky_slope",
+        "peak"
+      ],
+      "looks_like": "像趴在雲端碎石堆上的白色小星星，中間有橘紅色小點！",
+      "height_cm_range": [
+        3,
+        8
+      ],
+      "height_compare": "比你的大拇指還矮很多！",
+      "height_tier": "finger",
+      "superpower": "葉子肥肥厚厚像小水庫，專門對付高山又乾又冷的石頭坡！",
+      "bloom_months": [
+        7,
+        8
+      ],
+      "taiwan_link": "千島離瓣堇是北海道與千島列島的北方種，台灣沒有這一種；它和本州名為「クモマスミレ」的黃花堇菜科植物也只是名字容易混到，其實完全不同科喔！"
+    },
+    "adult_notes": {
+      "scientific_name": "Saxifraga merkii",
+      "family": "虎耳草科（ユキノシタ科）",
+      "book_summary": "書中列於利尻山與千島之北方高山草本，7–8 月開花。",
+      "ecology_detail": "經雙重查核：雖中文譯名含「堇」，但依「利尻山、千島」產地確定對應虎耳草科之チシマクモマグサ（Saxifraga merkii），本州中部砂礫地的クモマスミレ（Viola crassa subsp. alpicola，菫菜科）為不同科物種。（辨識重點：肉質小葉簇生、葉端通常不三裂（不同於本州クモマグサ）；花白色、5 瓣，花藥呈醒目橘紅色。）",
+      "lookalike_toxicity_warning": "易因中文譯名含「堇」與菫菜科之クモマスミレ（Viola crassa subsp. alpicola）混淆；依利尻山／千島產地確認為虎耳草科 Saxifraga merkii。無可食紀錄，禁止試食。",
+      "red_list_status": "國立公園禁採｜北海道高山保護植物，多數地區禁止採集。",
+      "medicinal_or_horticulture": "無紀錄｜純粹北方生態研究與高山觀賞指標種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：チシマクモマグサ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%B7%E3%83%9E%E3%82%AF%E3%83%A2%E3%83%9E%E3%82%B0%E3%82%B5"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "08",
@@ -294,7 +584,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ヤナギラン"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8A%E3%82%AE%E3%83%A9%E3%83%B3"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8A%E3%82%AE%E3%83%A9%E3%83%B3",
+    "kids_card": {
+      "edible_badge": {
+        "level": "caution_edible",
+        "label": "🍽️ 歷史上有人泡茶，但別亂採"
+      },
+      "terrains": [
+        "meadow",
+        "shrub"
+      ],
+      "looks_like": "像一根高高舉起來、開滿桃紅小花的仙女魔法棒！",
+      "height_cm_range": [
+        60,
+        150
+      ],
+      "height_compare": "長得跟小學生的身高差不多高！",
+      "height_tier": "kid",
+      "superpower": "森林發生大火後，它常常是最先衝回來開出粉紅花海的勇敢先鋒！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣的高山草坡也有同科（柳葉菜科）的小親戚，像是台灣常見的高山柳葉菜，同樣結出會飛的毛絨絨降落傘種子。"
+    },
+    "adult_notes": {
+      "scientific_name": "Chamaenerion angustifolium",
+      "family": "柳葉菜科（アカバナ科）",
+      "book_summary": "8 月於山野成片盛開紅紫花穗的高大草本，葉形似柳葉。",
+      "ecology_detail": "先驅植物，常見於山火跡、伐採地或登山道開闊處，長野高原（霧峰、白馬、八岳周邊）夏季常形成壯觀花海。（辨識重點：株高可達 1 公尺以上，披針形互生葉形似柳葉；紅紫色 4 瓣花自下而上依序開放形成長總狀花序，果熟後釋放大量白色冠毛種子。）",
+      "lookalike_toxicity_warning": "歐亞歷史上有乾燥葉片製成「柳蘭茶（Ivan Chai）」之紀錄，但野外需注意是否受污染，且日本國立公園內依法嚴禁採摘。",
+      "red_list_status": "國立公園禁採｜雖非全國性紅皮書物種，但在國立公園與自然保護區內依法禁採。",
+      "medicinal_or_horticulture": "傳統藥用｜歐亞傳統民間用於草本茶與舒緩發炎，亦為著名蜜源植物（蜂蜜香氣清甜）。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ヤナギラン",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8A%E3%82%AE%E3%83%A9%E3%83%B3"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "09",
@@ -331,7 +662,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ヒナザクラ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%8A%E3%82%B6%E3%82%AF%E3%83%A9"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%8A%E3%82%B6%E3%82%AF%E3%83%A9",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 小心刺激皮膚，不能吃"
+      },
+      "terrains": [
+        "wetland",
+        "meadow"
+      ],
+      "looks_like": "像穿著純白小澎裙、中間別著黃色胸針的小寶寶花！",
+      "height_cm_range": [
+        5,
+        15
+      ],
+      "height_compare": "大概跟你的食指差不多高",
+      "height_tier": "finger",
+      "superpower": "只住在日本東北好多雪的大山上，冬天蓋在厚厚棉被般的雪底下！",
+      "bloom_months": [
+        7,
+        8
+      ],
+      "taiwan_link": "台灣屬於亞熱帶海島，沒有東北日本海側那樣厚重的春季雪田，所以這種迷你白花櫻草只在東北深山才能遇見喔。"
+    },
+    "adult_notes": {
+      "scientific_name": "Primula nipponica",
+      "family": "報春花科（サクラソウ科）",
+      "book_summary": "日本東北代表性小型白花報春，書中點名鳥海山與栗駒山。",
+      "ecology_detail": "日本固有種（東北地方多雪山岳特有），非長野分布；常在雪溪邊緣或高層濕原群生，融雪後立即綻放。（辨識重點：全株僅 5–15 cm 高，花瓣純白 5 裂、中央帶明亮黃心，與紅紫花的エゾコザクラ形成鮮明對比。）",
+      "lookalike_toxicity_warning": "報春花科具輕微皮膚與黏膜刺激風險；野外切勿採食或碰觸汁液揉眼。",
+      "red_list_status": "國立公園禁採｜東北諸國定公園／國立公園內嚴禁採集與踐踏濕原。",
+      "medicinal_or_horticulture": "觀賞園藝｜東北高山夏季賞花焦點植物。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ヒナザクラ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%8A%E3%82%B6%E3%82%AF%E3%83%A9"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "10",
@@ -368,7 +741,49 @@
       "platform": "iNaturalist",
       "source_url": "https://www.inaturalist.org/taxa/491357"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%8E%E3%83%9E%E3%83%B3%E3%83%8D%E3%83%B3%E3%82%B0%E3%82%B5"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%8E%E3%83%9E%E3%83%B3%E3%83%8D%E3%83%B3%E3%82%B0%E3%82%B5",
+    "kids_card": {
+      "edible_badge": {
+        "level": "inedible",
+        "label": "❌ 不能吃喔，看就好"
+      },
+      "terrains": [
+        "rocky_slope",
+        "cliff"
+      ],
+      "looks_like": "像鋪在石頭縫上的綠色小米粒，夏天開出黃色小星星！",
+      "height_cm_range": [
+        5,
+        15
+      ],
+      "height_compare": "大概跟手指頭一樣高",
+      "height_tier": "finger",
+      "superpower": "肥嘟嘟的葉子會自己存水，大太陽曬在乾燥岩壁上也活得超好！",
+      "bloom_months": [
+        6,
+        7
+      ],
+      "taiwan_link": "台灣高山有它的超棒親戚——「玉山佛甲草」（Sedum morrisonense），一樣喜歡爬在海拔三千公尺的碎石和岩石上開出黃色小星星！"
+    },
+    "adult_notes": {
+      "scientific_name": "Sedum japonicum",
+      "family": "景天科（ベンケイソウ科）",
+      "book_summary": "長野代表名山戶隱山與八岳的岩生多肉植物，開亮黃色星狀花。",
+      "ecology_detail": "貼附於日照充足的岩石與裸地，具優異耐旱能力，為戶隱山與八岳岩場常見物種。（辨識重點：圓柱形多肉葉片緊密排列於匍匐莖上，常因日照轉紅；夏季抽出直立花莖，綻放鮮黃色 5 瓣星形小花。）",
+      "lookalike_toxicity_warning": "景天科部分品種含刺激性生物鹼，誤食可能引起腹瀉與腸胃不適；野外不可當野菜採食。",
+      "red_list_status": "一般保護｜若位於戶隱山（妙高戶隱連山國立公園）或八岳自然公園內，仍須遵守禁採規定。",
+      "medicinal_or_horticulture": "觀賞園藝｜常見於日本岩生花園與屋頂綠化生態研究。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ミヤママンネングサ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%8E%E3%83%9E%E3%83%B3%E3%83%8D%E3%83%B3%E3%82%B0%E3%82%B5"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "11",
@@ -405,7 +820,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ハクサンオミナエシ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%AA%E3%83%9F%E3%83%8A%E3%82%A8%E3%82%B7"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%AA%E3%83%9F%E3%83%8A%E3%82%A8%E3%82%B7",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "rocky_slope",
+        "meadow"
+      ],
+      "looks_like": "像掛在楓葉小樹上的金黃色小鈴鐺花束！",
+      "height_cm_range": [
+        20,
+        40
+      ],
+      "height_compare": "大概跟你的膝蓋差不多高",
+      "height_tier": "knee",
+      "superpower": "夏天開亮黃色小花，到了秋天葉子還會變身成超炫的火紅色！",
+      "bloom_months": [
+        7,
+        8
+      ],
+      "taiwan_link": "台灣平地與中低海拔有同屬親戚「黃花敗醬」，不過日本這群高山種適應寒冷岩石坡，秋天還會配合高山霜降轉成楓紅。"
+    },
+    "adult_notes": {
+      "scientific_name": "Patrinia triloba",
+      "family": "忍冬科（舊敗醬科）（スイカズラ科（旧オミナエシ科））",
+      "book_summary": "亮黃色花團如金鈴的高山敗醬植物，盛開於白馬八方尾根與立山一帶。",
+      "ecology_detail": "長野白馬八方尾根是極具代表性的賞花點；喜排水良好的砂礫岩地，花後秋季紅葉極為豔麗。（辨識重點：葉片 3–5 掌狀裂如楓葉（故又名コキンレイカ）；聚傘花序綻放大量明亮鮮黃色 5 裂小花，具極短花距。）",
+      "lookalike_toxicity_warning": "忍冬科（舊敗醬科）高山保護花卉，無明確食用紀錄，國立公園內禁採。",
+      "red_list_status": "國立公園禁採｜白馬岳與立山均屬中部山岳國立公園，嚴禁採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜夏季黃花與秋季鮮紅秋葉皆為八方尾根代表景觀。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ハクサンオミナエシ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%AA%E3%83%9F%E3%83%8A%E3%82%A8%E3%82%B7"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "12",
@@ -427,7 +884,7 @@
     ],
     "book_summary": "低矮貼地生長的小型黃花薔薇科植物，代表產地為立山與白馬岳。",
     "ecology_notes": "偏愛融雪較晚的砂礫與岩場邊緣，廣布北半球寒帶高山；日本僅集中於本州中部高山與北海道。",
-    "identification_tips": "不同於深山金梅（ミヤマキンバイ）的大朵明亮黃花，立山金梅的黃色花瓣**非常小且窄，甚至比綠色萼片還短**，葉片為具 3 齒裂先端的小藍綠葉。",
+    "identification_tips": "不同於深山金梅（ミヤマキンバイ）的大朵明亮黃花，立山金梅的黃色花瓣非常小且窄，甚至比綠色萼片還短，葉片為具 3 齒裂先端的小藍綠葉。",
     "edibility_level": "不可食",
     "edibility_detail": "無食用紀錄，不可採食。",
     "usage_level": "無紀錄",
@@ -441,7 +898,48 @@
       "platform": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sibbaldia_procumbens_RF.jpg"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "rocky_slope",
+        "peak"
+      ],
+      "looks_like": "像緊緊貼在石頭上、開著迷你黃花的小綠坐墊！",
+      "height_cm_range": [
+        3,
+        10
+      ],
+      "height_compare": "比你的大拇指還要矮！",
+      "height_tier": "finger",
+      "superpower": "它的黃色花瓣故意長得超迷你，連綠色的花托都比花瓣還大呢！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "它是冰河時期留在北半球高海拔的「寒帶老居民」，台灣緯度較南、高山缺乏夏季晚融雪田，所以沒有立山金梅喔。"
+    },
+    "adult_notes": {
+      "scientific_name": "Sibbaldia procumbens",
+      "family": "薔薇科（バラ科）",
+      "book_summary": "低矮貼地生長的小型黃花薔薇科植物，代表產地為立山與白馬岳。",
+      "ecology_detail": "偏愛融雪較晚的砂礫與岩場邊緣，廣布北半球寒帶高山；日本僅集中於本州中部高山與北海道。（辨識重點：不同於深山金梅（ミヤマキンバイ）的大朵明亮黃花，立山金梅的黃色花瓣非常小且窄，甚至比綠色萼片還短，葉片為具 3 齒裂先端的小藍綠葉。）",
+      "lookalike_toxicity_warning": "易與深山金梅混淆（立山金梅花瓣極小、甚至短於萼片）；無食用紀錄，禁止採摘。",
+      "red_list_status": "國立公園禁採｜立山與白馬岳位於中部山岳國立公園，嚴禁採集。",
+      "medicinal_or_horticulture": "無紀錄｜生態學與極地／高山植物地理研究指標種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：タテヤマキンバイ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "13",
@@ -479,7 +977,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ミヤマコゴメグサ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%B3%E3%82%B4%E3%83%A1%E3%82%B0%E3%82%B5"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%B3%E3%82%B4%E3%83%A1%E3%82%B0%E3%82%B5",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "meadow",
+        "rocky_slope"
+      ],
+      "looks_like": "像一粒粒白色小香米，上面還畫著可愛的紫色小鬍鬚！",
+      "height_cm_range": [
+        5,
+        18
+      ],
+      "height_compare": "大概跟手掌張開差不多高",
+      "height_tier": "bottle",
+      "superpower": "它是一個「半寄生小偵探」，根部會悄悄借旁邊草兒的水分來喝！",
+      "bloom_months": [
+        7,
+        8
+      ],
+      "taiwan_link": "台灣合歡山與玉山也有超像的親戚——「玉山小米草」（Euphrasia transmorrisonensis），一樣開著白底紫紋、帶黃色斑點的小米粒花！"
+    },
+    "adult_notes": {
+      "scientific_name": "Euphrasia insignis",
+      "family": "列當科（舊玄參科）（ハマウツボ科（旧ゴマノハグサ科））",
+      "book_summary": "一年生半寄生高山草本，白底帶紫紋與黃斑的小花極富辨識度。",
+      "ecology_detail": "根系會吸收周圍禾本科與莎草科植物的水分與養分（半寄生），在長野高山草坡盛夏隨處可見。（辨識重點：植株矮小直立，花冠白色唇形，下唇 3 裂且具有醒目的紫色細條紋與中央黃斑，花小如米粒。）",
+      "lookalike_toxicity_warning": "歐美近緣種雖有眼部草本歷史，但高山原生種屬保護植物且具生態共生特性，嚴禁採集。",
+      "red_list_status": "國立公園禁採｜高山草本帶保護植物，禁止採集。",
+      "medicinal_or_horticulture": "傳統藥用｜歐美近緣種（Eyebright）歷史上用於眼部保健草本，但日本高山種嚴禁採集入藥。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ミヤマコゴメグサ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%B3%E3%82%B4%E3%83%A1%E3%82%B0%E3%82%B5"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "14",
@@ -517,7 +1057,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ハクサンチドリ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%81%E3%83%89%E3%83%AA"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%81%E3%83%89%E3%83%AA",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護蘭花，不能拔喔"
+      },
+      "terrains": [
+        "meadow",
+        "wetland"
+      ],
+      "looks_like": "像一群紫紅色的迷你小千鳥，停在花梗上準備起飛！",
+      "height_cm_range": [
+        15,
+        40
+      ],
+      "height_compare": "跟小腿到膝蓋差不多高",
+      "height_tier": "knee",
+      "superpower": "每一朵小花的下面都裂成三片尖尖的，就像張開翅膀飛翔的小鳥！",
+      "bloom_months": [
+        7
+      ],
+      "taiwan_link": "台灣高山同樣有許多美麗的地生野生蘭，但是像白山千鳥這種靠雪地濕潤度生存的北方蘭花，是日本夏季高山的限定驚喜。"
+    },
+    "adult_notes": {
+      "scientific_name": "Dactylorhiza aristata",
+      "family": "蘭科（ラン科）",
+      "book_summary": "7 月盛開的紅紫色高山蘭科代表種，唇瓣三裂如飛鳥展開。",
+      "ecology_detail": "廣布於北海道、東北與本州中部（白馬岳、立山）濕潤草地，是夏季登山最容易見到的美麗地生蘭。（辨識重點：花序濃密呈圓錐狀紅紫色（偶見白花個體），唇瓣先端尖銳 3 裂宛如「千鳥（鴴鳥）」振翅飛翔。）",
+      "lookalike_toxicity_warning": "蘭科極易成為盜採目標；不可食用，各國立公園內依法重罰禁止採挖。",
+      "red_list_status": "國立公園禁採｜蘭科植物極易遭盜採，各國立公園與地方自治體均嚴格禁採。",
+      "medicinal_or_horticulture": "觀賞園藝｜日本夏季高山花畑的代表性地生蘭。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ハクサンチドリ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%81%E3%83%89%E3%83%AA"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "15",
@@ -539,7 +1120,7 @@
     ],
     "book_summary": "書中點名信州駒岳與日光之小白花十字花科植物，7 月開花。",
     "ecology_notes": "與擬南芥（シロイヌナズナ）同屬，是高山環境適應與異源多倍體進化的重要研究模式種。經核對與近緣種ハクサンハタザオ之差異：本種長角果直線狀且種子具窄翼。",
-    "identification_tips": "白色 4 瓣小花，偶帶淡紫暈；基生葉成蓮座狀羽裂。關鍵分辨：ミヤマハタザオ的**種子具窄翼、果莢不呈念珠狀收縮**；ハクサンハタザオ（*A. halleri* subsp. *gemmifera*）果莢呈念珠狀收縮且種子無翼。",
+    "identification_tips": "白色 4 瓣小花，偶帶淡紫暈；基生葉成蓮座狀羽裂。關鍵分辨：ミヤマハタザオ的種子具窄翼、果莢不呈念珠狀收縮；ハクサンハタザオ（A. halleri subsp. gemmifera）果莢呈念珠狀收縮且種子無翼。",
     "edibility_level": "不可食",
     "edibility_detail": "高山小型十字花科野生種，無食用價值且受保護。",
     "usage_level": "無紀錄",
@@ -553,7 +1134,48 @@
       "platform": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Arabidopsis_lyrata_subsp._kamchatica_(7833310128).jpg"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%8F%E3%82%BF%E3%82%B6%E3%82%AA"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%8F%E3%82%BF%E3%82%B6%E3%82%AA",
+    "kids_card": {
+      "edible_badge": {
+        "level": "inedible",
+        "label": "❌ 科學研究小花，不能吃"
+      },
+      "terrains": [
+        "rocky_slope",
+        "shrub"
+      ],
+      "looks_like": "像十字形狀的純白小鈕扣，長在岩石邊！",
+      "height_cm_range": [
+        10,
+        25
+      ],
+      "height_compare": "大概跟一個保溫水壺差不多高",
+      "height_tier": "bottle",
+      "superpower": "它是植物科學家的超級明星，專門幫忙研究植物怎麼適應冷冷的高山！",
+      "bloom_months": [
+        7
+      ],
+      "taiwan_link": "雖然名字裡有「薺」，但它跟我們常吃的薺菜不一樣，是適應日本高山碎石地的遠緣親戚，科學家常拿它研究耐寒演化。"
+    },
+    "adult_notes": {
+      "scientific_name": "Arabidopsis kamchatica subsp. kamchatica",
+      "family": "十字花科（アブラナ科）",
+      "book_summary": "書中點名信州駒岳與日光之小白花十字花科植物，7 月開花。",
+      "ecology_detail": "與擬南芥（シロイヌナズナ）同屬，是高山環境適應與異源多倍體進化的重要研究模式種。經核對與近緣種ハクサンハタザオ之差異：本種長角果直線狀且種子具窄翼。（辨識重點：白色 4 瓣小花，偶帶淡紫暈；基生葉成蓮座狀羽裂。關鍵分辨：ミヤマハタザオ的種子具窄翼、果莢不呈念珠狀收縮；ハクサンハタザオ（A. halleri subsp. gemmifera）果莢呈念珠狀收縮且種子無翼。）",
+      "lookalike_toxicity_warning": "關鍵分辨：ミヤマハタザオ種子具窄翼、長角果不呈念珠狀收縮；近緣種ハクサンハタザオ果莢呈念珠狀收縮且種子無翼。無食用紀錄且受保護。",
+      "red_list_status": "國立公園禁採｜位於中央阿爾卑斯與日光國立公園保護範圍內，禁止採集。",
+      "medicinal_or_horticulture": "無紀錄｜植物學演化與基因體學研究之重要指標植物。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ミヤマハタザオ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%8F%E3%82%BF%E3%82%B6%E3%82%AA"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "16",
@@ -591,7 +1213,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/タケシマラン"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%82%B7%E3%83%9E%E3%83%A9%E3%83%B3"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%82%B7%E3%83%9E%E3%83%A9%E3%83%B3",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 小心紅果果有毒，不能吃"
+      },
+      "terrains": [
+        "forest"
+      ],
+      "looks_like": "像躲在森林葉子底下的小紅珍珠耳環！",
+      "height_cm_range": [
+        10,
+        25
+      ],
+      "height_compare": "大概跟水壺一樣高",
+      "height_tier": "bottle",
+      "superpower": "害羞地把小花藏在葉子下面躲雨，夏末會掛出亮晶晶的紅果果！",
+      "bloom_months": [
+        7,
+        8
+      ],
+      "taiwan_link": "台灣霧林帶與針葉林下也有相似的百合科（或假葉樹科）林床植物，同樣喜歡踩著軟綿綿的苔蘚陰涼角落。"
+    },
+    "adult_notes": {
+      "scientific_name": "Streptopus streptopoides",
+      "family": "百合科（ユリ科）",
+      "book_summary": "棲息於亞高山陰暗針葉林床，垂掛細小紅花與鮮紅漿果。",
+      "ecology_detail": "長野亞高山帶（如八岳、白馬、木曾駒岳林下）常見，喜愛苔蘚覆蓋的半陰林床。（辨識重點：葉片互生具平行脈，葉柄無明顯彎折；小花藏於葉腋下方呈淡黃帶暗紫紅色，夏末結出光亮鮮紅球形漿果。）",
+      "lookalike_toxicity_warning": "⚠️ 紅色漿果外型極易讓小朋友誤認成好吃野莓！但廣義百合科許多野生漿果含刺激性皂苷與潛在毒性，嚴禁誤食。",
+      "red_list_status": "國立公園禁採｜林床原生植物，自然公園內禁止採摘。",
+      "medicinal_or_horticulture": "無紀錄｜亞高山林下生態與鳥類傳播種子指標種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：タケシマラン",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%82%B7%E3%83%9E%E3%83%A9%E3%83%B3"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "17",
@@ -627,7 +1290,48 @@
       "platform": "iNaturalist",
       "source_url": "https://www.inaturalist.org/taxa/840198"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%82%AB%E3%83%B3%E3%83%95%E3%82%B9%E3%83%9E"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%82%AB%E3%83%B3%E3%83%95%E3%82%B9%E3%83%9E",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 稀有保護種，不能拔喔"
+      },
+      "terrains": [
+        "rocky_slope",
+        "peak"
+      ],
+      "looks_like": "像蓋在火山灰石頭上的白色梅花小棉被！",
+      "height_cm_range": [
+        3,
+        10
+      ],
+      "height_compare": "比你的大拇指還要矮！",
+      "height_tier": "finger",
+      "superpower": "別人嫌火山砂礫地又乾又會滑，它卻在那裡織出漂亮的軟墊花朵！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣高山沒有這種北海道活火山專屬的「雌阿寒小棉被」，它見證了日本東北與北海道的火山地質歷史。"
+    },
+    "adult_notes": {
+      "scientific_name": "Arenaria merckioides var. merckioides",
+      "family": "石竹科（ナデシコ科）",
+      "book_summary": "以雌阿寒岳命名的稀有火山砂礫植物，開純白精緻 5 瓣花。",
+      "ecology_detail": "日本特產級稀有高山植物，僅分布於雌阿寒岳、大雪山系、知床及東北少數火山（如鳥海山）的不穩定砂礫坡。（辨識重點：成墊狀貼地鋪展如「衾（棉被）」，肉質細葉密生；白色花朵 5 瓣圓潤如梅花，花萼帶短毛。）",
+      "lookalike_toxicity_warning": "環境省紅皮書絕滅危惧 II 類（VU）；石竹科極稀有火山砂礫地特有群落，禁止接近踩踏與採食。",
+      "red_list_status": "環境省紅皮書 VU｜日本環境省紅皮書絕滅危惧 II 類（VU），阿寒摩周國立公園內嚴格保護禁採。",
+      "medicinal_or_horticulture": "無紀錄｜極具火山生態演化價值的指標種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：メアカンフスマ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%82%AB%E3%83%B3%E3%83%95%E3%82%B9%E3%83%9E"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "18",
@@ -654,7 +1358,7 @@
     "usage_level": "無紀錄",
     "usage_detail": "無合法藥用／食用利用紀錄。",
     "conservation_level": "環境省紅皮書 EN",
-    "conservation_detail": "環境省紅皮書 **絕滅危惧 IB 類（EN）**、大分縣紅皮書 **IA 類（CR）**，屬極高保護等級稀有植物。",
+    "conservation_detail": "環境省紅皮書 絕滅危惧 IB 類（EN）、大分縣紅皮書 IA 類（CR），屬極高保護等級稀有植物。",
     "image_path": "assets/images/18.webp",
     "image_credit": {
       "author": "(c) Urgamal Magsar, some rights reserved (CC BY), uploaded by Urgamal Magsar",
@@ -662,7 +1366,47 @@
       "platform": "iNaturalist",
       "source_url": "https://www.inaturalist.org/taxa/1255043"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%AF%E3%82%B7%E3%83%9C%E3%82%A6%E3%83%95%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%AF%E3%82%B7%E3%83%9C%E3%82%A6%E3%83%95%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 有毒混淆危險＋極稀有禁碰"
+      },
+      "terrains": [
+        "meadow"
+      ],
+      "looks_like": "像一把撐在九州大草原上的白色迷你小雨傘！",
+      "height_cm_range": [
+        40,
+        80
+      ],
+      "height_compare": "大概跟小學生的腰差不多高",
+      "height_tier": "kid",
+      "superpower": "它是這次 27 種裡唯一的九州南部代表，非常非常稀少喔！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣中低海拔與高山也有許多繖形科「小雨傘」植物（如當歸、獨活的親戚），但筑紫芹是九州大分縣火山草原才有的珍稀植物。"
+    },
+    "adult_notes": {
+      "scientific_name": "Pimpinella thellungiana var. gustavohegiana",
+      "family": "繖形科（セリ科）",
+      "book_summary": "書中唯一收錄的九州（大分）草本代表，8 月開花之繖形科極稀有種。",
+      "ecology_detail": "大分縣（九重、由布鶴見火山高原）特產稀有種，因草原開發、植林與自然演替導致棲地急劇萎縮。（辨識重點：複繖形花序開白色小花，葉片羽狀細裂；外觀易與其他繖形科混同，野外識別須特別謹慎。）",
+      "lookalike_toxicity_warning": "⚠️ 最高等級警示：繖形科（セリ科）包含劇毒植物水毒芹（ドクゼリ），外觀極易混淆造成致命誤食！且筑紫芹為環境省 EN、大分縣 CR 極危滅絕種，絕對禁止採摘與試食。",
+      "red_list_status": "環境省紅皮書 EN｜環境省紅皮書 絕滅危惧 IB 類（EN）、大分縣紅皮書 IA 類（CR），屬極高保護等級稀有植物。",
+      "medicinal_or_horticulture": "無紀錄｜無合法藥用／食用利用紀錄。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ツクシボウフウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%AF%E3%82%B7%E3%83%9C%E3%82%A6%E3%83%95%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "19",
@@ -699,7 +1443,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/オヤマノエンドウ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8E%E3%82%A8%E3%83%B3%E3%83%89%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8E%E3%82%A8%E3%83%B3%E3%83%89%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 小心有毒，不能吃喔！"
+      },
+      "terrains": [
+        "peak",
+        "rocky_slope"
+      ],
+      "looks_like": "像縮小版、趴在石頭上的紫色迷你豌豆花！",
+      "height_cm_range": [
+        5,
+        10
+      ],
+      "height_compare": "比你的手指頭還要矮一點點",
+      "height_tier": "finger",
+      "superpower": "葉子長滿銀白色細毛，像穿上防曬防風外套，把身體壓低躲開高山強風！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣高山沒有棘豆屬的御山豌豆，但長野三大名山（白馬、駒岳、八岳）夏天的山頂碎石坡幾乎都靠它染上漂亮紫色。"
+    },
+    "adult_notes": {
+      "scientific_name": "Oxytropis japonica",
+      "family": "豆科（マメ科）",
+      "book_summary": "長野核心名山（信州駒岳、白馬岳、八岳）最具代表性的紫花豆科高山植物。",
+      "ecology_detail": "日本固有高山植物，偏好海拔 2,500m 以上裸露礫石與風衝草地，是夏季長野高山健行的明星花種。（辨識重點：羽狀複葉密被銀白色絹毛以防紫外線與失水；濃紫紅色蝶形花數朵聚生於直立花莖頂端。）",
+      "lookalike_toxicity_warning": "⚠️ 棘豆屬（Oxytropis）植物常含苦馬豆素類生物鹼，對人畜皆具神經與肝腎毒性風險！雖然像迷你豌豆但絕對不能吃。",
+      "red_list_status": "國立公園禁採｜中部山岳、中央阿爾卑斯與南阿爾卑斯等國立公園嚴格禁止採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜日本高山生態象徵植物之一，供登山遠觀欣賞。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：オヤマノエンドウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A4%E3%83%9E%E3%83%8E%E3%82%A8%E3%83%B3%E3%83%89%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "20",
@@ -736,7 +1521,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/イワショウブ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%B7%E3%83%A7%E3%82%A6%E3%83%96"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%B7%E3%83%A7%E3%82%A6%E3%83%96",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 黏黏的不能吃喔！"
+      },
+      "terrains": [
+        "wetland",
+        "rocky_slope"
+      ],
+      "looks_like": "像一根塗了透明膠水的白色小花棒！",
+      "height_cm_range": [
+        20,
+        45
+      ],
+      "height_compare": "大概跟你的膝蓋差不多高",
+      "height_tier": "knee",
+      "superpower": "它的花梗會分泌超黏的膠水，連想爬上來偷吃花蜜的小螞蟻都會被黏住！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "科學家近年發現它的近緣種甚至會像食蟲植物一樣吸收被黏住的小蟲養分！台灣的濕地也有毛氈苔等黏蟲高手喔。"
+    },
+    "adult_notes": {
+      "scientific_name": "Triantha japonica",
+      "family": "岩菖蒲科（舊百合科）（チシマゼキショウ科（旧ユリ科））",
+      "book_summary": "棲息於濕原與岩濕地的白花植物，花莖密生黏性腺毛。",
+      "ecology_detail": "廣布本州中部以北（尾瀨、立山、白馬周邊濕原）。研究發現其花莖分泌黏液可黏捕小型飛蟲，近緣種已被確認具有食蟲植物特徵（偽食蟲／黏捕保護）。（辨識重點：劍形葉基生如菖蒲；總狀花序開純白 6 瓣小花，觸摸花莖上部常有明顯黏感（故又名ムシトリゼキショウ）。）",
+      "lookalike_toxicity_warning": "具刺激性且文獻警示不可食用；濕原脆弱生態區請勿離開木道或碰觸採摘。",
+      "red_list_status": "國立公園禁採｜濕原指標物種，國立公園內禁採與禁離木道。",
+      "medicinal_or_horticulture": "無紀錄｜近年成為食蟲生態演化研究的注目物種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：イワショウブ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%B7%E3%83%A7%E3%82%A6%E3%83%96"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "21",
@@ -760,7 +1586,7 @@
     ],
     "book_summary": "盛夏於岩礫縫隙間傲然綻放的藍紫色大鐘花。",
     "ecology_notes": "廣泛見於長野四大名山（白馬、木曾駒岳、八岳、御嶽）的山頂裸岩地帶，是強風低溫環境的適應典範。",
-    "identification_tips": "與近緣種チシマギキョウ分辨：岩桔梗花冠內側**無明顯長絨毛**、花瓣裂片較尖且花朵多斜向上方開放；チシマギキョウ花緣密生白絨毛。",
+    "identification_tips": "與近緣種チシマギキョウ分辨：岩桔梗花冠內側無明顯長絨毛、花瓣裂片較尖且花朵多斜向上方開放；チシマギキョウ花緣密生白絨毛。",
     "edibility_level": "不可食",
     "edibility_detail": "無食用紀錄，屬高山觀賞保護種。",
     "usage_level": "觀賞園藝",
@@ -774,7 +1600,49 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/イワギキョウ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AE%E3%82%AD%E3%83%A7%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AE%E3%82%AD%E3%83%A7%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "rocky_slope",
+        "cliff",
+        "peak"
+      ],
+      "looks_like": "像插在石頭縫裡、朝天空吹響的紫色小喇叭！",
+      "height_cm_range": [
+        5,
+        15
+      ],
+      "height_compare": "大概跟你的大拇指到手機一樣高",
+      "height_tier": "finger",
+      "superpower": "別看它身材嬌小，花朵卻大得誇張，而且最愛長在強風吹不停的岩縫裡！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "它和前面介紹的矮沙參一樣屬於桔梗科；台灣的玉山、合歡山高山碎石坡也有台灣高山桔梗／沙參家族一起接力開花！"
+    },
+    "adult_notes": {
+      "scientific_name": "Campanula lasiocarpa",
+      "family": "桔梗科（キキョウ科）",
+      "book_summary": "盛夏於岩礫縫隙間傲然綻放的藍紫色大鐘花。",
+      "ecology_detail": "廣泛見於長野四大名山（白馬、木曾駒岳、八岳、御嶽）的山頂裸岩地帶，是強風低溫環境的適應典範。（辨識重點：與近緣種チシマギキョウ分辨：岩桔梗花冠內側無明顯長絨毛、花瓣裂片較尖且花朵多斜向上方開放；チシマギキョウ花緣密生白絨毛。）",
+      "lookalike_toxicity_warning": "與近緣種チシマギキョウ分辨：岩桔梗花冠內側無長絨毛且花瓣裂片較尖。無食用紀錄，國立公園內禁採。",
+      "red_list_status": "國立公園禁採｜高山帶嚴格保護植物，禁止採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜夏季日本阿爾卑斯稜線最經典的紫藍花影。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：イワギキョウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%82%AE%E3%82%AD%E3%83%A7%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "22",
@@ -798,7 +1666,7 @@
     ],
     "book_summary": "花色耀眼如梅的五瓣鮮黃高山薔薇，為夏季阿爾卑斯草坡主角。",
     "ecology_notes": "廣泛分布於白馬岳、立山、木曾駒岳與御嶽山，耐強風貧瘠，常成片點綴山坡形成金色花氈。",
-    "identification_tips": "對照立山金梅：深山金梅為 **3 出複葉、鋸齒深鋭**，鮮黃色 5 瓣花較大（直徑約 1.5–2 cm），花瓣基部呈明顯心形凹缺。",
+    "identification_tips": "對照立山金梅：深山金梅為 3 出複葉、鋸齒深鋭，鮮黃色 5 瓣花較大（直徑約 1.5–2 cm），花瓣基部呈明顯心形凹缺。",
     "edibility_level": "不可食",
     "edibility_detail": "無食用紀錄，切勿採食。",
     "usage_level": "觀賞園藝",
@@ -812,7 +1680,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ミヤマキンバイ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4",
+    "kids_card": {
+      "edible_badge": {
+        "level": "protected",
+        "label": "🛡️ 保護植物，不能拔喔"
+      },
+      "terrains": [
+        "meadow",
+        "rocky_slope"
+      ],
+      "looks_like": "像灑在綠色山坡上的閃亮金黃色五瓣小梅花！",
+      "height_cm_range": [
+        10,
+        20
+      ],
+      "height_compare": "大概跟你的水壺差不多高",
+      "height_tier": "bottle",
+      "superpower": "一開花就把整片高山坡地變成金光閃閃的黃金地毯！",
+      "bloom_months": [
+        7
+      ],
+      "taiwan_link": "台灣高山有它超有名的一對雙胞胎親戚——「玉山金梅」（Potentilla tugitakensis），同樣在夏天把合歡山與玉山妝點成亮黃色！"
+    },
+    "adult_notes": {
+      "scientific_name": "Potentilla matsumurae",
+      "family": "薔薇科（バラ科）",
+      "book_summary": "花色耀眼如梅的五瓣鮮黃高山薔薇，為夏季阿爾卑斯草坡主角。",
+      "ecology_detail": "廣泛分布於白馬岳、立山、木曾駒岳與御嶽山，耐強風貧瘠，常成片點綴山坡形成金色花氈。（辨識重點：對照立山金梅：深山金梅為 3 出複葉、鋸齒深鋭，鮮黃色 5 瓣花較大（直徑約 1.5–2 cm），花瓣基部呈明顯心形凹缺。）",
+      "lookalike_toxicity_warning": "與立山金梅辨識：深山金梅為 3 出複葉、大朵五瓣鮮黃花（直徑約 1.5–2cm）。不可採食，國立公園內禁止採摘。",
+      "red_list_status": "國立公園禁採｜各國立公園內禁止採集。",
+      "medicinal_or_horticulture": "觀賞園藝｜高山帶最重要的代表性黃花景觀種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ミヤマキンバイ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%AD%E3%83%B3%E3%83%90%E3%82%A4"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "23",
@@ -836,7 +1745,7 @@
     ],
     "book_summary": "藍紫色花朵隨日照開閉的精緻高山龍膽，8 月盛開於濕潤草坡。",
     "ecology_notes": "常見於白馬岳、木曾駒岳、立山與尾瀨一帶，對光線溫度敏感，陰雨天或傍晚花朵會自動閉合保護花粉。",
-    "identification_tips": "植株低矮（5–12 cm），卵形小葉對生；花冠深藍紫色漏斗形，**花裂片間具有明顯副裂片（像多出 5 片小花瓣）**，花喉帶細白紋。",
+    "identification_tips": "植株低矮（5–12 cm），卵形小葉對生；花冠深藍紫色漏斗形，花裂片間具有明顯副裂片（像多出 5 片小花瓣），花喉帶細白紋。",
     "edibility_level": "不可食",
     "edibility_detail": "龍膽科含強烈苦味苷類，過量刺激腸胃，野外不可隨意採食。",
     "usage_level": "傳統藥用",
@@ -850,7 +1759,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ミヤマリンドウ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "inedible",
+        "label": "❌ 苦苦的不能吃喔！"
+      },
+      "terrains": [
+        "wetland",
+        "meadow"
+      ],
+      "looks_like": "像一朵深藍色的小星星，有太陽時才打開、下雨就閉起來！",
+      "height_cm_range": [
+        5,
+        12
+      ],
+      "height_compare": "跟你的手指頭差不多高",
+      "height_tier": "finger",
+      "superpower": "內建天氣感應器！天氣不好或天黑時會自動關上花門保護花粉！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣高山有超夢幻的同科親戚——「阿里山龍膽」與「玉山龍膽」，它們也和深山龍膽一樣，曬到太陽才會打開藍色小星星喔！"
+    },
+    "adult_notes": {
+      "scientific_name": "Gentiana nipponica",
+      "family": "龍膽科（リンドウ科）",
+      "book_summary": "藍紫色花朵隨日照開閉的精緻高山龍膽，8 月盛開於濕潤草坡。",
+      "ecology_detail": "常見於白馬岳、木曾駒岳、立山與尾瀨一帶，對光線溫度敏感，陰雨天或傍晚花朵會自動閉合保護花粉。（辨識重點：植株低矮（5–12 cm），卵形小葉對生；花冠深藍紫色漏斗形，花裂片間具有明顯副裂片（像多出 5 片小花瓣），花喉帶細白紋。）",
+      "lookalike_toxicity_warning": "龍膽科含強烈苦味苷類，雖部分同科根部作傳統健胃藥，但過量刺激腸胃，且高山種受保護嚴禁採集。",
+      "red_list_status": "國立公園禁採｜高山濕原與草本帶保護植物，依法禁採。",
+      "medicinal_or_horticulture": "傳統藥用｜同科龍膽屬根部傳統作健胃苦味藥，但高山種受嚴格保護禁採。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ミヤマリンドウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "24",
@@ -871,14 +1821,14 @@
       "shirouma"
     ],
     "book_summary": "書中並列利尻山與長野白馬岳的珍貴豆科高山植物，8 月開淡黃花。",
-    "ecology_notes": "主要分布於北海道利尻山（本州白馬岳一帶亦有極稀有記錄與對應棘豆族群）；與下垂花序的リシリオウギ（*Astragalus frigidus*）不同，本種花序上仰。",
+    "ecology_notes": "主要分布於北海道利尻山（本州白馬岳一帶亦有極稀有記錄與對應棘豆族群）；與下垂花序的リシリオウギ（Astragalus frigidus）不同，本種花序上仰。",
     "identification_tips": "淡黃白色蝶形花直立簇生於花莖頂端，全株羽狀複葉具細毛，與白花或紫花的オヤマノエンドウ區別明顯。",
     "edibility_level": "有毒",
     "edibility_detail": "棘豆屬（Oxytropis）具潛在生物鹼毒性，嚴禁誤食。",
     "usage_level": "無紀錄",
     "usage_detail": "重要高山隔離分布保育物種。",
     "conservation_level": "環境省紅皮書 VU",
-    "conservation_detail": "日本環境省第 5 次紅皮書列為 **絕滅危惧 II 類（VU）**（原為 EN），嚴禁採摘。",
+    "conservation_detail": "日本環境省第 5 次紅皮書列為 絕滅危惧 II 類（VU）（原為 EN），嚴禁採摘。",
     "image_path": "assets/images/24.webp",
     "image_credit": {
       "author": "(c) Andy Fyon, some rights reserved (CC BY-NC), uploaded by Andy Fyon",
@@ -886,7 +1836,48 @@
       "platform": "iNaturalist",
       "source_url": "https://www.inaturalist.org/taxa/154238"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B7%E3%83%AA%E3%82%B2%E3%83%B3%E3%82%B2"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B7%E3%83%AA%E3%82%B2%E3%83%B3%E3%82%B2",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 小心有毒＋稀有禁採"
+      },
+      "terrains": [
+        "peak",
+        "rocky_slope"
+      ],
+      "looks_like": "像奶油黃色、朝天空舉起來的迷你小豆花！",
+      "height_cm_range": [
+        10,
+        20
+      ],
+      "height_compare": "大概跟一罐小水瓶差不多高",
+      "height_tier": "bottle",
+      "superpower": "它只挑日本最厲害的幾個高山山頂住，花朵會乖乖朝上迎向陽光！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣高山沒有利尻黃耆；這株植物在利尻山與白馬岳相隔千里卻都有紀錄，是研究冰河時期植物怎麼搬家的珍貴線索！"
+    },
+    "adult_notes": {
+      "scientific_name": "Oxytropis campestris subsp. rishiriensis",
+      "family": "豆科（マメ科）",
+      "book_summary": "書中並列利尻山與長野白馬岳的珍貴豆科高山植物，8 月開淡黃花。",
+      "ecology_detail": "主要分布於北海道利尻山（本州白馬岳一帶亦有極稀有記錄與對應棘豆族群）；與下垂花序的リシリオウギ（Astragalus frigidus）不同，本種花序上仰。（辨識重點：淡黃白色蝶形花直立簇生於花莖頂端，全株羽狀複葉具細毛，與白花或紫花的オヤマノエンドウ區別明顯。）",
+      "lookalike_toxicity_warning": "⚠️ 棘豆屬（Oxytropis）具生物鹼潛在毒性，嚴禁誤食！環境省第 5 次紅皮書列為 VU（絕滅危惧 II 類），嚴禁採摘。",
+      "red_list_status": "環境省紅皮書 VU｜日本環境省第 5 次紅皮書列為 絕滅危惧 II 類（VU）（原為 EN），嚴禁採摘。",
+      "medicinal_or_horticulture": "無紀錄｜重要高山隔離分布保育物種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：リシリゲンゲ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B7%E3%83%AA%E3%82%B2%E3%83%B3%E3%82%B2"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "25",
@@ -923,7 +1914,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/ミヤマアケボノソウ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%A2%E3%82%B1%E3%83%9C%E3%83%8E%E3%82%BD%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%A2%E3%82%B1%E3%83%9C%E3%83%8E%E3%82%BD%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "inedible",
+        "label": "❌ 苦苦的不能吃喔！"
+      },
+      "terrains": [
+        "rocky_slope",
+        "wetland"
+      ],
+      "looks_like": "像夜晚星星般的深紫黑色小五角花，靠近看還綴著亮點！",
+      "height_cm_range": [
+        15,
+        35
+      ],
+      "height_compare": "大概跟一個保溫瓶差不多高",
+      "height_tier": "bottle",
+      "superpower": "穿上全高山最神祕的「暗紫黑色晚禮服」，在雪融溪邊超酷超特別！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "台灣高海拔山區也有同屬（當藥屬 Swertia）的親戚，像阿里山當藥等，花瓣基部同樣藏著精巧的蜜腺斑點！"
+    },
+    "adult_notes": {
+      "scientific_name": "Swertia perennis subsp. cuspidata",
+      "family": "龍膽科（リンドウ科）",
+      "book_summary": "長野信州駒岳與白馬岳代表名花，暗紫褐色星狀花瓣綴有精緻斑點。",
+      "ecology_detail": "偏愛冷涼潮濕的溪流岩縫與雪田旁，常見於信州駒岳、白馬岳及岩手縣早池峰山。（辨識重點：花色呈獨特的暗黑紫色（遠看近黑紫，近看極精緻），5 枚花瓣尖長星形展開，基部具明顯深紫脈紋與蜜腺斑點。）",
+      "lookalike_toxicity_warning": "龍膽科苦味草本，無食用價值且易刺激腸胃；長野核心保護植物，嚴禁採摘。",
+      "red_list_status": "國立公園禁採｜分布稀少，位於中央／北阿爾卑斯及早池峰保護區內嚴格禁採。",
+      "medicinal_or_horticulture": "無紀錄｜以稀有奇特的花色成為長野高山攝影愛好者追尋目標。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：ミヤマアケボノソウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A4%E3%83%9E%E3%82%A2%E3%82%B1%E3%83%9C%E3%83%8E%E3%82%BD%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "26",
@@ -961,7 +1993,48 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/タテヤマリンドウ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "inedible",
+        "label": "❌ 濕原保護花，不能吃喔"
+      },
+      "terrains": [
+        "wetland"
+      ],
+      "looks_like": "像一朵淡淡天空藍的小喇叭，害羞地站在濕地草苔中間！",
+      "height_cm_range": [
+        5,
+        10
+      ],
+      "height_compare": "跟你的手指頭差不多高",
+      "height_tier": "finger",
+      "superpower": "原本住在平地的春龍膽，適應高山變小巧了，而且只有出太陽才開花！",
+      "bloom_months": [
+        7,
+        8
+      ],
+      "taiwan_link": "台灣合歡山與玉山的「阿里山龍膽」也是這群高山龍膽家族的遠房親戚，同樣喜歡靠陽光決定什麼時候開門迎客！"
+    },
+    "adult_notes": {
+      "scientific_name": "Gentiana thunbergii var. minor",
+      "family": "龍膽科（リンドウ科）",
+      "book_summary": "棲息於高層濕原的淡藍紫或純白色迷你龍膽，常與草苔相伴。",
+      "ecology_detail": "是平地春龍膽（ハルリンドウ）的高山變種，於立山、尾瀨及長野北部濕地（如池塘濕原）7–8 月開花。（辨識重點：花色較深山龍膽淡（多呈淡粉藍或純白，花喉帶細紋），同樣隨陽光盛開、陰雨閉合，株形極為嬌小。）",
+      "lookalike_toxicity_warning": "高層濕原極脆弱，龍膽科含苦味成分不可採食，切勿離開木道踩踏。",
+      "red_list_status": "國立公園禁採｜高層濕原生態極脆弱，嚴格禁止離開木道或採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜日本高山濕原生態導覽明星物種。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：タテヤマリンドウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%86%E3%83%A4%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%89%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   },
   {
     "id": "27",
@@ -998,6 +2071,47 @@
       "platform": "Wikimedia Commons (via Wikipedia JA)",
       "source_url": "https://ja.wikipedia.org/wiki/オオサクラソウ"
     },
-    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%BD%E3%82%A6"
+    "wiki_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%BD%E3%82%A6",
+    "kids_card": {
+      "edible_badge": {
+        "level": "toxic",
+        "label": "⚠️ 小心刺激皮膚，不能吃"
+      },
+      "terrains": [
+        "forest",
+        "meadow"
+      ],
+      "looks_like": "像一棵迷你小櫻花樹，一圈圈開出好多桃紅色花朵！",
+      "height_cm_range": [
+        25,
+        50
+      ],
+      "height_compare": "大概跟你的膝蓋差不多高",
+      "height_tier": "knee",
+      "superpower": "它的圓葉子長得像迷你楓葉，是這次報春花姊妹裡個頭最大的大姊姊！",
+      "bloom_months": [
+        8
+      ],
+      "taiwan_link": "這群豪華的大型報春花偏好北海道與日本本州高海拔的多雪濕地；1896 年牧野富太郎來台調查時，記錄了截然不同的亞熱帶台灣森林。"
+    },
+    "adult_notes": {
+      "scientific_name": "Primula jesoana",
+      "family": "報春花科（サクラソウ科）",
+      "book_summary": "長野御嶽山與白馬岳代表性大型報春花，如野櫻般層層綻放。",
+      "ecology_detail": "喜歡林緣濕地與雪融溪畔，從北海道至長野中部高山（御嶽山、白馬岳）均有分布。（辨識重點：株高可達 30–50 cm（較蝦夷子櫻、雛櫻大型許多），圓腎形葉片掌狀 7–9 淺裂如楓葉；花莖上層層排列鮮濃桃紅紫色 5 瓣花。）",
+      "lookalike_toxicity_warning": "⚠️ 報春花科腺毛含櫻草醌類刺激物質，部分人觸碰汁液可能引起接觸性皮膚炎，嚴禁誤食或搓揉葉面。",
+      "red_list_status": "國立公園禁採｜受各國立公園與山野草保護條例管制，嚴禁採摘。",
+      "medicinal_or_horticulture": "觀賞園藝｜日本高山最具華麗氣質的原生櫻草之一。",
+      "external_links": [
+        {
+          "title": "Wikipedia（日文）：オオサクラソウ",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%BD%E3%82%A6"
+        },
+        {
+          "title": "日本環境省紅皮書檢索",
+          "url": "https://ikilog.biodic.go.jp/Rdb/"
+        }
+      ]
+    }
   }
 ]
