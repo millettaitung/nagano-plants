@@ -34,16 +34,6 @@
     coast: "海風岩岸・濱海草叢",
   };
 
-  const ALPINE_BANDS = [
-    { key: "forest", label: "森林" },
-    { key: "shrub", label: "灌木" },
-    { key: "wetland", label: "濕地" },
-    { key: "rocky_slope", label: "岩石坡" },
-    { key: "peak", label: "山頂" },
-  ];
-
-  const CONTINUOUS_ALPINE = new Set(["forest", "shrub", "wetland", "rocky_slope", "peak"]);
-
   const HEIGHT_EMOJI = {
     finger: "☝️ 手指",
     bottle: "🧴 水壺",
@@ -137,26 +127,14 @@
   }
 
   // Scene Mapping (read-only over data/plants.json)
+  // Directly displays each plant's individual handcrafted terrain painting(s) (no overview slide).
   function resolvePlantScenes(plant) {
     const terrains = (plant.kids_card && plant.kids_card.terrains) || [];
-    if (terrains.length === 1) {
-      const k = terrains[0];
+    if (terrains.length >= 1) {
       return {
-        mode: "single",
-        slides: [{ src: `assets/scenes/scene_${k}.webp`, label: TERRAIN_LABELS[k] || k }],
-      };
-    }
-    if (terrains.length >= 2 && terrains.every((t) => CONTINUOUS_ALPINE.has(t))) {
-      const chain = terrains.map((t) => TERRAIN_LABELS[t] || t).join(" → ");
-      return {
-        mode: "multi_alpine",
-        slides: [{ src: "assets/scenes/scene_multi_alpine.webp", label: `複合高山・${chain}` }],
-      };
-    }
-    if (terrains.length >= 2) {
-      return {
-        mode: "carousel",
+        mode: terrains.length === 1 ? "single" : "carousel",
         slides: terrains.map((t) => ({
+          key: t,
           src: `assets/scenes/scene_${t}.webp`,
           label: TERRAIN_LABELS[t] || t,
         })),
@@ -164,7 +142,7 @@
     }
     return {
       mode: "single",
-      slides: [{ src: "assets/scenes/scene_multi_alpine.webp", label: "高山環境" }],
+      slides: [{ key: "rocky_slope", src: "assets/scenes/scene_rocky_slope.webp", label: "岩石坡" }],
     };
   }
 
@@ -729,7 +707,7 @@
       ? `攝影：${escapeHtml(credit.author || "Wikimedia / iNaturalist")} ｜ 授權：${escapeHtml(credit.license || "CC")} ｜ <a href="${escapeHtml(credit.source_url)}" target="_blank" rel="noopener">圖源連結 ↗</a>`
       : "開放授權植物照片";
 
-    // Resolve 16:9 watercolor scenes
+    // Resolve 16:9 watercolor terrain scenes directly
     const sceneInfo = resolvePlantScenes(p);
     const slidesHtml = sceneInfo.slides
       .map(
@@ -741,21 +719,9 @@
       .join("");
 
     const isCarousel = sceneInfo.slides.length > 1;
-    const isMultiAlpine = sceneInfo.mode === "multi_alpine";
-    const activeTerrainSet = new Set((kc.terrains || []));
     const initialPill = isCarousel
       ? `1/${sceneInfo.slides.length} ${sceneInfo.slides[0].label}`
-      : isMultiAlpine
-        ? "垂直海拔地形圖"
-        : sceneInfo.slides[0].label;
-
-    const elevationStripHtml = isMultiAlpine
-      ? `<div class="elevation-strip" aria-label="垂直海拔地形帶對照">
-          <span class="elev-arrow">低</span>
-          ${ALPINE_BANDS.map((b) => `<span class="elev-band${activeTerrainSet.has(b.key) ? " active" : ""}">${b.label}</span>`).join('<span class="elev-sep">›</span>')}
-          <span class="elev-arrow">高</span>
-        </div>`
-      : "";
+      : sceneInfo.slides[0].label;
 
     const switcherHtml = isCarousel
       ? `<div class="scene-switcher">
@@ -768,14 +734,11 @@
         </div>`
       : "";
 
-    const firstTerrainKey = (kc.terrains && kc.terrains[0]) || "rocky_slope";
-    const geoHintText = isMultiAlpine
-      ? (kc.terrains || []).map((t) => TERRAIN_LABELS[t] || t).join(" → ")
-      : TERRAIN_GEOMORPH[firstTerrainKey] || "";
+    const firstSlideKey = sceneInfo.slides[0].key;
     const geoCaptionHtml = `
       <div class="scene-geo-caption">
         <span class="geo-elev">📍 ${escapeHtml(p.elevation_zone || "高山帶")}</span>
-        <span class="geo-tag" id="scene-geo-tag">${escapeHtml(geoHintText)}</span>
+        <span class="geo-tag" id="scene-geo-tag">${escapeHtml(TERRAIN_GEOMORPH[firstSlideKey] || "")}</span>
       </div>`;
 
     const bloomHtml = [6, 7, 8, 9]
@@ -805,7 +768,7 @@
     const adultOpen = state.adultSectionUserToggled !== null ? state.adultSectionUserToggled : isDesktop;
 
     container.innerHTML = `
-      <div class="detail-left">
+      <div class="detail-left" id="detail-left" data-active-media="photo">
         <div class="hero-photo-wrap">
           <img class="hero-photo" src="${p.image_path}" alt="${escapeHtml(p.book_name)}" />
           <span class="photo-no-pill">No. ${p.id}${p.in_nagano ? " ・ 長野" : ""}</span>
@@ -815,9 +778,13 @@
         <div class="scene-showcase">
           <span class="scene-pill" id="scene-pill-label">${escapeHtml(initialPill)}</span>
           <div class="scene-track" id="scene-track">${slidesHtml}</div>
-          ${elevationStripHtml}
           ${switcherHtml}
           ${geoCaptionHtml}
+        </div>
+
+        <div class="desktop-media-tabs" role="tablist" aria-label="切換實拍與繪本場景">
+          <button type="button" class="media-tab-btn active" role="tab" aria-selected="true" data-media-tab="photo">📷 植物實拍</button>
+          <button type="button" class="media-tab-btn" role="tab" aria-selected="false" data-media-tab="scene">🎨 地形繪本</button>
         </div>
 
         <nav class="detail-pager" id="detail-pager" aria-label="上下一朵切換">
@@ -931,6 +898,21 @@
       </div>
     `;
 
+    // Wire desktop media switcher tabs (Option B: single full uncropped image)
+    const detailLeftEl = document.getElementById("detail-left");
+    const mediaTabBtns = container.querySelectorAll(".media-tab-btn");
+    mediaTabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.getAttribute("data-media-tab");
+        if (detailLeftEl) detailLeftEl.setAttribute("data-active-media", target);
+        mediaTabBtns.forEach((b) => {
+          const isAct = b === btn;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-selected", isAct ? "true" : "false");
+        });
+      });
+    });
+
     // Wire carousel switcher & scroll sync
     if (isCarousel) {
       const track = document.getElementById("scene-track");
@@ -940,12 +922,13 @@
 
       const updateSceneIndicator = (activeIdx) => {
         const clamped = Math.max(0, Math.min(sceneInfo.slides.length - 1, activeIdx));
-        pill.textContent = `${clamped + 1}/${sceneInfo.slides.length} ${sceneInfo.slides[clamped].label}`;
+        const activeSlide = sceneInfo.slides[clamped];
+        pill.textContent = `${clamped + 1}/${sceneInfo.slides.length} ${activeSlide.label}`;
         dots.forEach((d, i) => d.classList.toggle("active", i === clamped));
         tabs.forEach((t, i) => t.classList.toggle("active", i === clamped));
         const geoTag = document.getElementById("scene-geo-tag");
-        if (geoTag && kc.terrains && kc.terrains[clamped]) {
-          geoTag.textContent = TERRAIN_GEOMORPH[kc.terrains[clamped]] || "";
+        if (geoTag) {
+          geoTag.textContent = TERRAIN_GEOMORPH[activeSlide.key] || "";
         }
       };
 

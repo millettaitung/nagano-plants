@@ -1,7 +1,6 @@
-const CACHE_NAME = "plants-v5";
+const CACHE_NAME = "plants-v8";
 const SCENE_KEYS = [
   "cliff",
-  "multi_alpine",
   "meadow",
   "forest",
   "shrub",
@@ -13,8 +12,8 @@ const SCENE_KEYS = [
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=1.4",
-  "./app.js?v=1.4",
+  "./styles.css?v=1.7",
+  "./app.js?v=1.7",
   "./manifest.json",
   "./data/plants.json",
   "./data/mountains.json",
